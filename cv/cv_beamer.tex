@@ -1,0 +1,274 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\newif\ifbibliography
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% remove section numbering
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{section title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{subsection title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Lebenslauf David Fritsch},
+  pdfauthor={David Fritsch},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Lebenslauf David Fritsch}
+\author{David Fritsch}
+\date{2025}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{David Fritsch}
+\protect\phantomsection\label{name}
+\pandocbounded{\includegraphics[keepaspectratio]{https://i.imgur.com/obulco1.png}}
+📍 München, Deutschland ✉️ fritsch.david@gmail.com 📞 +49 1515 1732557
+\href{https://linkedin.com/david_fritsch}{LinkedIn} \textbar{} \href{https://github.com/go-xoxo}{GitHub} \textbar{} \href{https://x.com/whatifxxx}{Twitter}
+\end{frame}
+
+\begin{frame}
+\begin{block}{🚀 Kurzprofil}
+\protect\phantomsection\label{kurzprofil}
+Business Analyst \& BI-Spezialist mit 10+ Jahren Erfahrung bei Telefónica Deutschland in den Bereichen Reporting, Controlling und Datenanalyse. Praxisstark in der Automatisierung von Reportingsystemen, Betreuung von BI-Plattformen und als Schnittstelle zwischen Business und IT.
+\end{block}
+\end{frame}
+
+\begin{frame}
+\begin{block}{💼 Berufserfahrung}
+\protect\phantomsection\label{berufserfahrung}
+\begin{block}{\textbf{Telefónica Deutschland}}
+\protect\phantomsection\label{telefonica}
+2011 -- 2021 \textbar{} München
+\emph{Financial Analyst / Revenue Assurance Analyst}
+
+\begin{itemize}
+\tightlist
+\item
+  Sicherstellung und Weiterentwicklung von Reporting-Funktionalitäten (DBMS, Oracle Essbase, SAP BI, Excel)
+\item
+  Betreuung und Dokumentation von Berichtssystemen, Durchführung von Tests
+\item
+  Prozessoptimierung, Planung und Betreuung von Monatsabschlüssen
+\item
+  Mitarbeit und Weiterentwicklung im Bereich Oracle Essbase, SAP BI, Zusammenarbeit mit IT \& Controlling
+\item
+  Beratung und Unterstützung der Fachbereiche, Anwenderschulung
+\item
+  Durchführung von Datenanalysen und Ad-hoc-Auswertungen
+\item
+  Entwicklung von Reports und Standardberichten
+\end{itemize}
+
+\textbf{Leistungsbeurteilung:}
+Überdurchschnittliches Engagement, sehr sorgfältig, stets zur vollen Zufriedenheit, sehr gutes Team- und Schnittstellenverhalten.
+Eigenverantwortliche, präzise Arbeitsweise, Effizienz und Zuverlässigkeit werden besonders hervorgehoben.
+\end{block}
+
+\begin{block}{\textbf{world of staff (Telefónica Kundenprojekt)}}
+\protect\phantomsection\label{worldofstaff}
+2010 -- 2011 \textbar{} München
+\emph{Corporate Reporting \& Planning Systems Specialist}
+
+\begin{itemize}
+\tightlist
+\item
+  Unterstützung zentrales Konzernreporting und Monatsabschlüsse
+\item
+  Entwicklung \& Anpassung von Berichten in Excel/PowerPoint, SAP-Umstellung
+\item
+  Ad-hoc-Analysen, Systempflege
+\item
+  Sehr gute Leistungen, umfassende Fachkenntnisse, geschätzter Kollege
+\end{itemize}
+\end{block}
+\end{block}
+\end{frame}
+
+\begin{frame}
+\begin{block}{🎓 Ausbildung}
+\protect\phantomsection\label{ausbildung}
+\begin{block}{\textbf{Diplom-Betriebswirt (FH), Internationale Betriebswirtschaft}}
+\protect\phantomsection\label{diplom}
+Munich Business School \textbar{} Abschlussnote: 2,2 ("gut") \textbar{} 2009
+
+\begin{itemize}
+\tightlist
+\item
+  Diplomarbeit: Konfliktmanagement für Führungskräfte (Note 2,8)
+\item
+  Auslandssemester \& Praktika erfolgreich absolviert
+\end{itemize}
+\end{block}
+
+\begin{block}{\textbf{Abitur}}
+\protect\phantomsection\label{abitur}
+Luitpold-Gymnasium München \textbar{} 1999
+
+\begin{itemize}
+\tightlist
+\item
+  Englisch \& Französisch als Fremdsprachen
+\end{itemize}
+\end{block}
+\end{block}
+\end{frame}
+
+\begin{frame}
+\begin{block}{📑 Weiterbildung \& Zertifikate}
+\protect\phantomsection\label{weiterbildung}
+\begin{block}{\textbf{Data Science \& KI Intensivkurs (Vollzeit)}}
+\protect\phantomsection\label{datascience}
+Constructor Academy, München \textbar{} Mai -- August 2025
+Zertifikat über die erfolgreiche Absolvierung eines praxisnahen Vollzeit-Intensivkurses zu Data Science \& Künstlicher Intelligenz
+(Siehe Zeugnis)
+\end{block}
+
+\begin{block}{\textbf{Oracle SQL \& PL/SQL Zertifikat}}
+\protect\phantomsection\label{oracle}
+MunIQSoft \textbar{} Juni 2012
+Komplexe SQL-Statements, Datenmanipulation, Stored Procedures, Trigger
+\end{block}
+\end{block}
+\end{frame}
+
+\begin{frame}
+\begin{block}{🛠️ Fachkenntnisse \& Tools}
+\protect\phantomsection\label{fachkenntnisse}
+\begin{itemize}
+\tightlist
+\item
+  \textbf{BI \& Analytics:} Power BI, Tableau, Excel, SAP BW/SAP BI, Oracle Essbase, SQL
+\item
+  \textbf{Programmiersprachen:} Python, PL/SQL
+\item
+  Datenmanagement, Reporting-Automatisierung
+\item
+  Prozessoptimierung \& Schnittstellenkommunikation
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}
+\begin{block}{🤝 Soft Skills}
+\protect\phantomsection\label{softskills}
+💬 Kommunikativ \textbar{} 📊 Analytisch \textbar{} 🔎 Lösungsorientiert \textbar{} 🤝 Teamplayer \textbar{} 🕹️ Eigeninitiativ
+\end{block}
+\end{frame}
+
+\begin{frame}
+\begin{block}{🌐 Sprachen}
+\protect\phantomsection\label{sprachen}
+\textbf{Deutsch:} Muttersprache
+\textbf{Englisch:} Sehr gut in Wort und Schrift
+\textbf{Französisch:} Grundkenntnisse
+\end{block}
+\end{frame}
+
+\begin{frame}
+\begin{block}{🏓 Interessen (optional)}
+\protect\phantomsection\label{interessen}
+Künstliche Intelligenz \& Automatisierung \textbar{} Reisen \& Sprachen \textbar{} Tech-Community \& Hackathons
+\end{block}
+\end{frame}
+
+\begin{frame}
+\begin{block}{👉 Aspirierter Job}
+\protect\phantomsection\label{aspirierter-job}
+Business Analyst (w/m/d) im Bankwesen (z. B. Robert Half, München)
+\end{block}
+\end{frame}
+
+\begin{frame}
+Zeugnisse und Zertifikate: werden auf Wunsch gerne nachgereicht / liegen bei.
+\end{frame}
+
+\end{document}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" font-family="Arial, sans-serif">
+  <rect width="210" height="297" fill="#ffffff"/>
+  <g transform="translate(10,10)">
+    <rect width="117.43" height="277" fill="#f5f5f5"/>
+    <text x="5" y="6" font-size="6mm" font-weight="bold">Kontakt</text>
+    <text x="5" y="11" font-size="5mm" font-weight="normal">Max Mustermann</text>
+    <text x="5" y="16" font-size="5mm" font-weight="normal">Musterstraße 1</text>
+    <text x="5" y="21" font-size="5mm" font-weight="normal">12345 Musterstadt</text>
+    <text x="5" y="26" font-size="5mm" font-weight="normal">+49 170 1234567</text>
+    <text x="5" y="31" font-size="5mm" font-weight="normal">max@mustermann.de</text>
+    <text x="5" y="42" font-size="6mm" font-weight="bold">Fähigkeiten</text>
+    <text x="5" y="47" font-size="5mm" font-weight="normal">• Projektmanagement</text>
+    <text x="5" y="52" font-size="5mm" font-weight="normal">• Java, Python</text>
+    <text x="5" y="57" font-size="5mm" font-weight="normal">• Datenanalyse</text>
+    <text x="5" y="62" font-size="5mm" font-weight="normal">• Englisch, Französisch</text>
+    <rect x="117.43" width="72.57" height="277" fill="none"/>
+    <text x="122.43" y="8" font-size="8mm" font-weight="bold">Max Mustermann</text>
+    <text x="122.43" y="13" font-size="5mm" font-weight="normal">Senior Software Engineer</text>
+    <text x="122.43" y="25" font-size="7mm" font-weight="bold">Berufserfahrung</text>
+    <text x="122.43" y="30" font-size="5mm" font-weight="bold">ABC GmbH, 2020–heute</text>
+    <text x="122.43" y="35" font-size="5mm" font-weight="normal">• Webentwicklung mit JavaScript & Java</text>
+    <text x="122.43" y="40" font-size="5mm" font-weight="normal">• Teamleitung (5 Entwickler)</text>
+    <text x="122.43" y="50" font-size="5mm" font-weight="bold">XYZ AG, 2017–2020</text>
+    <text x="122.43" y="55" font-size="5mm" font-weight="normal">• Datenanalyse mit Python & Pandas</text>
+    <text x="122.43" y="60" font-size="5mm" font-weight="normal">• Report-Automatisierung</text>
+    <text x="122.43" y="72" font-size="7mm" font-weight="bold">Ausbildung</text>
+    <text x="122.43" y="77" font-size="5mm" font-weight="bold">M.Sc. Informatik, Uni Musterstadt, 2015–17</text>
+    <text x="122.43" y="82" font-size="5mm" font-weight="normal">• Schwerpunkt Künstliche Intelligenz</text>
+    <text x="122.43" y="87" font-size="5mm" font-weight="bold">B.Sc. Informatik, FH Beispiel, 2012–15</text>
+    <text x="122.43" y="92" font-size="5mm" font-weight="normal">• Projekt: Web-Framework</text>
+    <text x="122.43" y="277" font-size="4mm" fill="#888888">Seite 1 von 1</text>
+  </g>
+</svg>

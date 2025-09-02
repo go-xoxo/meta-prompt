@@ -1,0 +1,244 @@
+{
+  "pandoc-api-version": [1, 23],
+  "meta": {
+    "title": {"t": "MetaInlines", "c": [{"t": "Str", "c": "Lebenslauf David Fritsch"}]},
+    "author": {"t": "MetaInlines", "c": [{"t": "Str", "c": "David Fritsch"}]},
+    "date": {"t": "MetaInlines", "c": [{"t": "Str", "c": "2025"}]}
+  },
+  "blocks": [
+    {
+      "t": "Header",
+      "c": [1, ["name", [], []], [{"t": "Str", "c": "David Fritsch"}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Image", "c": [["", [], []], [], ["https://i.imgur.com/obulco1.png", "Foto"]]},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Str", "c": "📍 München, Deutschland"},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Str", "c": "✉️ fritsch.david@gmail.com"},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Str", "c": "📞 +49 1515 1732557"},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Link", "c": [["", [], []], [{"t": "Str", "c": "LinkedIn"}], ["https://linkedin.com/david_fritsch", ""]]},
+        {"t": "Str", "c": " | "},
+        {"t": "Link", "c": [["", [], []], [{"t": "Str", "c": "GitHub"}], ["https://github.com/go-xoxo", ""]]},
+        {"t": "Str", "c": " | "},
+        {"t": "Link", "c": [["", [], []], [{"t": "Str", "c": "Twitter"}], ["https://x.com/whatifxxx", ""]]}
+      ]
+    },
+    {"t": "HorizontalRule", "c": []},
+    {
+      "t": "Header",
+      "c": [2, ["kurzprofil", [], []], [{"t": "Str", "c": "🚀 Kurzprofil"}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "Business Analyst & BI-Spezialist mit 10+ Jahren Erfahrung bei Telefónica Deutschland in den Bereichen Reporting, Controlling und Datenanalyse. Praxisstark in der Automatisierung von Reportingsystemen, Betreuung von BI-Plattformen und als Schnittstelle zwischen Business und IT."}
+      ]
+    },
+    {"t": "HorizontalRule", "c": []},
+    {
+      "t": "Header",
+      "c": [2, ["berufserfahrung", [], []], [{"t": "Str", "c": "💼 Berufserfahrung"}]]
+    },
+    {
+      "t": "Header",
+      "c": [3, ["telefonica", [], []], [{"t": "Strong", "c": [{"t": "Str", "c": "Telefónica Deutschland"}]}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "2011 – 2021 | München"},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Emph", "c": [{"t": "Str", "c": "Financial Analyst / Revenue Assurance Analyst"}]}
+      ]
+    },
+    {
+      "t": "BulletList",
+      "c": [
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Sicherstellung und Weiterentwicklung von Reporting-Funktionalitäten (DBMS, Oracle Essbase, SAP BI, Excel)"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Betreuung und Dokumentation von Berichtssystemen, Durchführung von Tests"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Prozessoptimierung, Planung und Betreuung von Monatsabschlüssen"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Mitarbeit und Weiterentwicklung im Bereich Oracle Essbase, SAP BI, Zusammenarbeit mit IT & Controlling"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Beratung und Unterstützung der Fachbereiche, Anwenderschulung"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Durchführung von Datenanalysen und Ad-hoc-Auswertungen"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Entwicklung von Reports und Standardberichten"}]}]
+      ]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Strong", "c": [{"t": "Str", "c": "Leistungsbeurteilung:"}]},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Str", "c": "Überdurchschnittliches Engagement, sehr sorgfältig, stets zur vollen Zufriedenheit, sehr gutes Team- und Schnittstellenverhalten."},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Str", "c": "Eigenverantwortliche, präzise Arbeitsweise, Effizienz und Zuverlässigkeit werden besonders hervorgehoben."}
+      ]
+    },
+    {
+      "t": "Header",
+      "c": [3, ["worldofstaff", [], []], [{"t": "Strong", "c": [{"t": "Str", "c": "world of staff (Telefónica Kundenprojekt)"}]}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "2010 – 2011 | München"},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Emph", "c": [{"t": "Str", "c": "Corporate Reporting & Planning Systems Specialist"}]}
+      ]
+    },
+    {
+      "t": "BulletList",
+      "c": [
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Unterstützung zentrales Konzernreporting und Monatsabschlüsse"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Entwicklung & Anpassung von Berichten in Excel/PowerPoint, SAP-Umstellung"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Ad-hoc-Analysen, Systempflege"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Sehr gute Leistungen, umfassende Fachkenntnisse, geschätzter Kollege"}]}]
+      ]
+    },
+    {"t": "HorizontalRule", "c": []},
+    {
+      "t": "Header",
+      "c": [2, ["ausbildung", [], []], [{"t": "Str", "c": "🎓 Ausbildung"}]]
+    },
+    {
+      "t": "Header",
+      "c": [3, ["diplom", [], []], [{"t": "Strong", "c": [{"t": "Str", "c": "Diplom-Betriebswirt (FH), Internationale Betriebswirtschaft"}]}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "Munich Business School | Abschlussnote: 2,2 (\"gut\") | 2009"}
+      ]
+    },
+    {
+      "t": "BulletList",
+      "c": [
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Diplomarbeit: Konfliktmanagement für Führungskräfte (Note 2,8)"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Auslandssemester & Praktika erfolgreich absolviert"}]}]
+      ]
+    },
+    {
+      "t": "Header",
+      "c": [3, ["abitur", [], []], [{"t": "Strong", "c": [{"t": "Str", "c": "Abitur"}]}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "Luitpold-Gymnasium München | 1999"}
+      ]
+    },
+    {
+      "t": "BulletList",
+      "c": [
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Englisch & Französisch als Fremdsprachen"}]}]
+      ]
+    },
+    {"t": "HorizontalRule", "c": []},
+    {
+      "t": "Header",
+      "c": [2, ["weiterbildung", [], []], [{"t": "Str", "c": "📑 Weiterbildung & Zertifikate"}]]
+    },
+    {
+      "t": "Header",
+      "c": [3, ["datascience", [], []], [{"t": "Strong", "c": [{"t": "Str", "c": "Data Science & KI Intensivkurs (Vollzeit)"}]}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "Constructor Academy, München | Mai – August 2025"},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Str", "c": "Zertifikat über die erfolgreiche Absolvierung eines praxisnahen Vollzeit-Intensivkurses zu Data Science & Künstlicher Intelligenz"},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Str", "c": "(Siehe Zeugnis)"}
+      ]
+    },
+    {
+      "t": "Header",
+      "c": [3, ["oracle", [], []], [{"t": "Strong", "c": [{"t": "Str", "c": "Oracle SQL & PL/SQL Zertifikat"}]}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "MunIQSoft | Juni 2012"},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Str", "c": "Komplexe SQL-Statements, Datenmanipulation, Stored Procedures, Trigger"}
+      ]
+    },
+    {"t": "HorizontalRule", "c": []},
+    {
+      "t": "Header",
+      "c": [2, ["fachkenntnisse", [], []], [{"t": "Str", "c": "🛠️ Fachkenntnisse & Tools"}]]
+    },
+    {
+      "t": "BulletList",
+      "c": [
+        [{"t": "Plain", "c": [{"t": "Strong", "c": [{"t": "Str", "c": "BI & Analytics:"}]}, {"t": "Str", "c": " Power BI, Tableau, Excel, SAP BW/SAP BI, Oracle Essbase, SQL"}]}],
+        [{"t": "Plain", "c": [{"t": "Strong", "c": [{"t": "Str", "c": "Programmiersprachen:"}]}, {"t": "Str", "c": " Python, PL/SQL"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Datenmanagement, Reporting-Automatisierung"}]}],
+        [{"t": "Plain", "c": [{"t": "Str", "c": "Prozessoptimierung & Schnittstellenkommunikation"}]}]
+      ]
+    },
+    {"t": "HorizontalRule", "c": []},
+    {
+      "t": "Header",
+      "c": [2, ["softskills", [], []], [{"t": "Str", "c": "🤝 Soft Skills"}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "💬 Kommunikativ | 📊 Analytisch | 🔎 Lösungsorientiert | 🤝 Teamplayer | 🕹️ Eigeninitiativ"}
+      ]
+    },
+    {"t": "HorizontalRule", "c": []},
+    {
+      "t": "Header",
+      "c": [2, ["sprachen", [], []], [{"t": "Str", "c": "🌐 Sprachen"}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Strong", "c": [{"t": "Str", "c": "Deutsch:"}]}, 
+        {"t": "Str", "c": " Muttersprache"},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Strong", "c": [{"t": "Str", "c": "Englisch:"}]}, 
+        {"t": "Str", "c": " Sehr gut in Wort und Schrift"},
+        {"t": "SoftBreak", "c": []},
+        {"t": "Strong", "c": [{"t": "Str", "c": "Französisch:"}]}, 
+        {"t": "Str", "c": " Grundkenntnisse"}
+      ]
+    },
+    {"t": "HorizontalRule", "c": []},
+    {
+      "t": "Header",
+      "c": [2, ["interessen", [], []], [{"t": "Str", "c": "🏓 Interessen (optional)"}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "Künstliche Intelligenz & Automatisierung | Reisen & Sprachen | Tech-Community & Hackathons"}
+      ]
+    },
+    {"t": "HorizontalRule", "c": []},
+    {
+      "t": "Header",
+      "c": [2, ["aspirierter-job", [], []], [{"t": "Str", "c": "👉 Aspirierter Job"}]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "Business Analyst (w/m/d) im Bankwesen (z. B. Robert Half, München)"}
+      ]
+    },
+    {"t": "HorizontalRule", "c": []},
+    {
+      "t": "Para",
+      "c": [
+        {"t": "Str", "c": "Zeugnisse und Zertifikate: werden auf Wunsch gerne nachgereicht / liegen bei."}
+      ]
+    }
+  ]
+}

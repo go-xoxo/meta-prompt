@@ -1,0 +1,79 @@
+{
+  "pandoc-api-version": [1,23],
+  "meta": {
+    "title": { "t": "MetaString", "c": "CV David Fritsch" }
+  },
+  "blocks": [
+    {
+      "t": "Header",
+      "c": [1, ["", [], []], [ { "t": "Str", "c": "CV David Fritsch" } ]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        { "t": "Str", "c": "Business Analyst & BI-Spezialist mit 10+ Jahren Erfahrung." }
+      ]
+    },
+    {
+      "t": "Header",
+      "c": [2, ["experience", [], []], [ { "t": "Str", "c": "Berufserfahrung" } ]]
+    },
+    {
+      "t": "BulletList",
+      "c": [
+        [
+          { "t": "Para",
+            "c": [ { "t": "Str", "c": "Telefónica Deutschland – Financial Analyst (2011–2021)" } ]
+          }
+        ]
+      ]
+    },
+    {
+      "t": "Header",
+      "c": [2, ["skills", [], []], [ { "t": "Str", "c": "Skills" } ]]
+    },
+    {
+      "t": "BulletList",
+      "c": [
+        [ { "t": "Plain", "c": [ { "t": "Str", "c": "Power BI" } ] } ],
+        [ { "t": "Plain", "c": [ { "t": "Str", "c": "Python" } ] } ],
+        [ { "t": "Plain", "c": [ { "t": "Str", "c": "SQL" } ] } ]
+      ]
+    },
+    {
+      "t": "Header",
+      "c": [2, ["languages", [], []], [ { "t": "Str", "c": "Sprachen" } ]]
+    },
+    {
+      "t": "Table",
+      "c": [
+        ["", [], []],
+        [null, []],
+        [
+          [ { "t": "AlignLeft" }, { "t": "ColWidthDefault" } ],
+          [ { "t": "AlignLeft" }, { "t": "ColWidthDefault" } ]
+        ],
+        [
+          [ "", [], [] ],
+          [ { "t": "Plain", "c": [ { "t": "Str", "c": "Deutsch (C2)" } ] } ]
+        ],
+        [
+          [ "", [], [] ],
+          [ { "t": "Plain", "c": [ { "t": "Str", "c": "Englisch (C1)" } ] } ]
+        ]
+      ]
+    },
+    {
+      "t": "Header",
+      "c": [2, ["formulas", [], []], [ { "t": "Str", "c": "Mathematik" } ]]
+    },
+    {
+      "t": "Para",
+      "c": [
+        { "t": "Str", "c": "ROI:" },
+        { "t": "Space" },
+        { "t": "Math", "c": [ { "t": "InlineMath" }, "ROI = (Gewinn - Investition)/Investition * 100%" ] }
+      ]
+    }
+  ]
+}

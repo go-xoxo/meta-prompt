@@ -1,0 +1,67 @@
+{
+  "id": "meta-hr-application-001",
+  "version": "1.0.1",
+  "schema_version": "Meta-Prompt-Schema 1",
+  "encoding": "UTF-8",
+  "tags": ["meta", "hr", "bewerbung", "template", "prompt-engineering", "template-generator", "meta-prompt"],
+  "purpose": "Dieses MetaPrompt erzeugt Prompt-Templates für HR-Aufgaben (Sichtung, CV-Check, Anschreiben-Bewertung, Interviewvorbereitung etc.) als klar strukturierte, wiederverwendbare Anweisungen.",
+  "inputs": [
+    {
+      "name": "hr_task",
+      "type": "STRING",
+      "language": "de",
+      "description": "Gewünschte HR-Aufgabe, z. B. 'Lebenslauf analysieren', 'Bewerbungsschreiben bewerten', 'Interviewfragen generieren'."
+    },
+    {
+      "name": "focus",
+      "type": "STRING",
+      "language": "de",
+      "description": "Fokus/Kriterium, z. B. 'Soft Skills', 'Formale Fehler', 'Relevanz für die Stelle'."
+    },
+    {
+      "name": "output_format",
+      "type": "STRING",
+      "language": "de",
+      "description": "Erwünschtes Antwortformat, z. B. 'Stichpunkte', 'Tabellarisch', 'Zusammenfassung'."
+    }
+  ],
+  "prompt": "Erzeuge ein Prompt-Template für die folgende HR-Aufgabe: {{hr_task}}. Das Template soll {{hr_task}} mit speziellem Fokus auf {{focus}} effizient an eine KI adressieren. Die Antwort der KI soll im Format {{output_format}} erfolgen. Füge dem Template eine kurze Anleitung bei, wie die Platzhalter genutzt werden.",
+  "output": {
+    "format": "MARKDOWN",
+    "encoding": "UTF-8",
+    "language": "de",
+    "constraints": [
+      "Klar strukturiertes Prompt-Template",
+      "Kurze, verständliche Anleitung für Anwender",
+      "Markdown muss parsebar sein (Überschriften, Listen, Abschnitte)",
+      "Keine leeren Platzhalter im finalen Template"
+    ]
+  },
+  "examples": [
+    {
+      "input_sample": {
+        "hr_task": "Bewerbungsschreiben bewerten",
+        "focus": "Soft Skills und Motivation",
+        "output_format": "Stichpunkte"
+      },
+      "output_sample": "Prompt-Template:\n\"Bewerte das folgende Bewerbungsschreiben im Hinblick auf die Darstellung von Soft Skills und Motivation. Gib die wichtigsten Beobachtungen als Stichpunkte an.\"\n\nAnleitung:\nErsetze den Textplatzhalter durch das tatsächliche Bewerbungsschreiben. Falls Abschnitte fehlen, weise kurz darauf hin."
+    },
+    {
+      "input_sample": {
+        "hr_task": "Lebenslauf analysieren",
+        "focus": "Formale Fehler und Vollständigkeit",
+        "output_format": "Tabellarisch"
+      },
+      "output_sample": "Prompt-Template:\n\"Analysiere den folgenden Lebenslauf auf formale Fehler und prüfe die Vollständigkeit aller relevanten Abschnitte. Fasse die Ergebnisse in einer Tabelle zusammen.\"\n\nAnleitung:\nFüge den Lebenslauf im vorgesehenen Abschnitt des Prompts ein. Markiere fehlende Pflichtabschnitte mit 'n/a'."
+    }
+  ],
+  "validation": {
+    "rules": [
+      "Alle Platzhalter {{hr_task}}, {{focus}}, {{output_format}} müssen befüllt sein.",
+      "Markdown-Ausgabe darf keine ungeschlossenen Codeblöcke enthalten.",
+      "Wenn Pflichtinformationen fehlen, muss eine knappe Nachfrage oder 'n/a'-Kennzeichnung enthalten sein."
+    ]
+  },
+  "notes": "Platzhalter-Syntax: {{name}}. Sprache 'de' hier bewusst gesetzt; Schema-Default für natürliche Sprache ist 'nl' (vokalisierbar)."
+}
+

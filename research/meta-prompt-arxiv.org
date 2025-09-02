@@ -1,0 +1,687 @@
+  
+  
+
+[Skip to main content](#main-container)
+
+[![Cornell University](https://static.arxiv.org/static/base/1.0.0a5/images/cornell-reduced-white-SMALL.svg)](https://cornell.edu/)
+
+We gratefully acknowledge support from  
+the Simons Foundation, [member institutions](https://info.arxiv.org/about/ourmembers.html), and all contributors. [Donate](https://info.arxiv.org/about/donate.html)
+
+[![arxiv logo](https://static.arxiv.org/static/base/1.0.0a5/images/arxiv-logo-one-color-white.svg)](https://arxiv.org/)
+
+[Help](https://info.arxiv.org/help) | [Advanced Search](https://arxiv.org/search/advanced)
+
+All fields Title Author Abstract Comments Journal reference ACM classification MSC classification Report number arXiv identifier DOI ORCID arXiv author ID Help pages Full text
+
+ Search
+
+[Login](https://arxiv.org/login)
+
+# Showing 1–47 of 47 results
+
+[Search v0.5.6 released 2020-02-24](https://github.com/arXiv/arxiv-search/releases)  
+
+Query: [order: -announced\_date\_first; size: 50; include\_cross\_list: True; terms: AND title=meta prompting](https://arxiv.org/search/advanced?terms-0-operator=AND&terms-0-term=meta+prompting&terms-0-field=title&classification-physics_archives=all&classification-include_cross_list=include&date-filter_by=all_dates&date-year=&date-from_date=&date-to_date=&date-date_type=submitted_date&abstracts=show&size=50&order=-announced_date_first)
+
+[Refine query](https://arxiv.org/search/advanced?terms-0-operator=AND&terms-0-term=meta+prompting&terms-0-field=title&classification-physics_archives=all&classification-include_cross_list=include&date-filter_by=all_dates&date-year=&date-from_date=&date-to_date=&date-date_type=submitted_date&abstracts=show&size=50&order=-announced_date_first)[New search](https://arxiv.org/search/advanced)
+
+[Simple Search](https://arxiv.org/search/?order=-announced_date_first&size=50)
+
+-   Terms-0
+    
+    <table id="terms-0"><tbody><tr><th><label for="terms-0-term">Search term...</label></th><td><input value="meta prompting" type="text" name="terms-0-term" id="terms-0-term"></td></tr><tr><th><label for="terms-0-operator">Operator</label></th><td><select name="terms-0-operator" id="terms-0-operator"><option value="AND" selected="">AND</option><option value="OR">OR</option><option value="NOT">NOT</option></select></td></tr><tr><th><label for="terms-0-field">Field</label></th><td><select name="terms-0-field" id="terms-0-field"><option value="title" selected="">Title</option><option value="author">Author(s)</option><option value="abstract">Abstract</option><option value="comments">Comments</option><option value="journal_ref">Journal reference</option><option value="acm_class">ACM classification</option><option value="msc_class">MSC classification</option><option value="report_num">Report number</option><option value="paper_id">arXiv identifier</option><option value="cross_list_category">Cross-list category</option><option value="doi">DOI</option><option value="orcid">ORCID</option><option value="author_id">arXiv author ID</option><option value="all">All fields</option></select></td></tr></tbody></table>
+
+<table id="classification"><tbody><tr><th><label for="classification-computer_science">Computer Science (cs)</label></th><td><input value="y" type="checkbox" name="classification-computer_science" id="classification-computer_science"></td></tr><tr><th><label for="classification-economics">Economics (econ)</label></th><td><input value="y" type="checkbox" name="classification-economics" id="classification-economics"></td></tr><tr><th><label for="classification-eess">Electrical Engineering and Systems Science (eess)</label></th><td><input value="y" type="checkbox" name="classification-eess" id="classification-eess"></td></tr><tr><th><label for="classification-mathematics">Mathematics (math)</label></th><td><input value="y" type="checkbox" name="classification-mathematics" id="classification-mathematics"></td></tr><tr><th><label for="classification-physics">Physics</label></th><td><input value="y" type="checkbox" name="classification-physics" id="classification-physics"></td></tr><tr><th><label for="classification-physics_archives">Physics Archives</label></th><td><select name="classification-physics_archives" id="classification-physics_archives"><option value="all" selected="">all</option><option value="astro-ph">astro-ph</option><option value="cond-mat">cond-mat</option><option value="gr-qc">gr-qc</option><option value="hep-ex">hep-ex</option><option value="hep-lat">hep-lat</option><option value="hep-ph">hep-ph</option><option value="hep-th">hep-th</option><option value="math-ph">math-ph</option><option value="nlin">nlin</option><option value="nucl-ex">nucl-ex</option><option value="nucl-th">nucl-th</option><option value="physics">physics</option><option value="quant-ph">quant-ph</option></select></td></tr><tr><th><label for="classification-q_biology">Quantitative Biology (q-bio)</label></th><td><input value="y" type="checkbox" name="classification-q_biology" id="classification-q_biology"></td></tr><tr><th><label for="classification-q_finance">Quantitative Finance (q-fin)</label></th><td><input value="y" type="checkbox" name="classification-q_finance" id="classification-q_finance"></td></tr><tr><th><label for="classification-statistics">Statistics (stat)</label></th><td><input value="y" type="checkbox" name="classification-statistics" id="classification-statistics"></td></tr><tr><th><label for="classification-include_cross_list">Include cross-list</label></th><td><ul id="classification-include_cross_list"><li><input value="include" type="radio" name="classification-include_cross_list" id="classification-include_cross_list-0" checked=""> <label for="classification-include_cross_list-0">Include cross-listed papers</label></li><li><input value="exclude" type="radio" name="classification-include_cross_list" id="classification-include_cross_list-1"> <label for="classification-include_cross_list-1">Exclude cross-listed papers</label></li></ul></td></tr></tbody></table>
+
+<table id="date"><tbody><tr><th><label for="date-filter_by">Filter by</label></th><td><ul id="date-filter_by"><li><input value="all_dates" type="radio" name="date-filter_by" id="date-filter_by-0" checked=""> <label for="date-filter_by-0">All dates</label></li><li><input value="past_12" type="radio" name="date-filter_by" id="date-filter_by-1"> <label for="date-filter_by-1">Past 12 months</label></li><li><input value="specific_year" type="radio" name="date-filter_by" id="date-filter_by-2"> <label for="date-filter_by-2">Specific year</label></li><li><input value="date_range" type="radio" name="date-filter_by" id="date-filter_by-3"> <label for="date-filter_by-3">Date range</label></li></ul></td></tr><tr><th><label for="date-year">Year</label></th><td><input value="" type="text" name="date-year" id="date-year"></td></tr><tr><th><label for="date-from_date">From</label></th><td><input value="" type="text" name="date-from_date" id="date-from_date"></td></tr><tr><th><label for="date-to_date">to</label></th><td><input value="" type="text" name="date-to_date" id="date-to_date"></td></tr><tr><th><label for="date-date_type">Apply to</label></th><td><ul id="date-date_type"><li><input value="submitted_date" type="radio" name="date-date_type" id="date-date_type-0" checked=""> <label for="date-date_type-0">Submission date (most recent)</label></li><li><input value="submitted_date_first" type="radio" name="date-date_type" id="date-date_type-1"> <label for="date-date_type-1">Submission date (original)</label></li><li><input value="announced_date_first" type="radio" name="date-date_type" id="date-date_type-2"> <label for="date-date_type-2">Announcement date</label></li></ul></td></tr></tbody></table>
+
+-    Show abstracts
+-    Hide abstracts
+
+2550100200 results per page.
+
+Sort results by Announcement date (newest first)Announcement date (oldest first)Submission date (newest first)Submission date (oldest first)Relevance
+
+Go
+
+1.  [arXiv:2508.18749](https://arxiv.org/abs/2508.18749)  \[[pdf](https://arxiv.org/pdf/2508.18749), [ps](https://arxiv.org/ps/2508.18749), [other](https://arxiv.org/format/2508.18749)\] 
+    
+    cs.AI
+    
+    Reflection-Enhanced Meta\-Optimization Integrating TextGrad-style Prompt Optimization with Memory-Driven Self-Evolution
+    
+    Authors: [Chunlong Wu](https://arxiv.org/search/?searchtype=author&query=Wu%2C+C), [Zhibo Qu](https://arxiv.org/search/?searchtype=author&query=Qu%2C+Z)
+    
+    Abstract: Recent advances in prompt optimization, exemplified by methods such as TextGrad, enable automatic, gradient-like refinement of textual prompts to enhance the performance of large language models (LLMs) on specific downstream tasks. However, current approaches are typically stateless and operate independently across optimization runs, lacking mechanisms to preserve and leverage historical optimizat… ▽ More Recent advances in prompt optimization, exemplified by methods such as TextGrad, enable automatic, gradient-like refinement of textual prompts to enhance the performance of large language models (LLMs) on specific downstream tasks. However, current approaches are typically stateless and operate independently across optimization runs, lacking mechanisms to preserve and leverage historical optimization experience. Furthermore, they are susceptible to overfitting, often yielding prompt updates that generalize poorly beyond the immediate task context. To address these limitations, we propose Reflection-Enhanced Meta-Optimization (REMO), a novel framework that integrates (1) a memory-augmented Reflection Retrieval-Augmented Generation (RAG) module - structured as a "mistake notebook" and (2) a Self-Adaptive Optimizer, implemented via an LLM-driven meta-controller that synthesizes epoch-level reflective insights to iteratively improve system-level prompting strategies. This architecture enables not only local, fine-grained prompt tuning akin to TextGrad, but also the systematic accumulation and reuse of cross-run optimization knowledge, thereby supporting continual improvement over time. We instantiate the REMO framework using Qwen3-32B in standard inference mode - without explicit chain-of-thought prompting - and evaluate its efficacy on the GSM8K benchmark for mathematical reasoning. Experimental results demonstrate that, compared to a TextGrad baseline, REMO achieves more stable and robust generalization, albeit at the cost of increased computational overhead. We provide a detailed exposition of the algorithmic design, conduct a qualitative and quantitative analysis of optimization dynamics, and present a comprehensive ablation study to elucidate the contributions of each component. △ Less
+    
+    Submitted 26 August, 2025; originally announced August 2025.
+    
+2.  [arXiv:2508.01443](https://arxiv.org/abs/2508.01443)  \[[pdf](https://arxiv.org/pdf/2508.01443), [ps](https://arxiv.org/ps/2508.01443), [other](https://arxiv.org/format/2508.01443)\] 
+    
+    cs.SE cs.AI
+    
+    Tuning LLM-based Code Optimization via Meta\-Prompting: An Industrial Perspective
+    
+    Authors: [Jingzhi Gong](https://arxiv.org/search/?searchtype=author&query=Gong%2C+J), [Rafail Giavrimis](https://arxiv.org/search/?searchtype=author&query=Giavrimis%2C+R), [Paul Brookes](https://arxiv.org/search/?searchtype=author&query=Brookes%2C+P), [Vardan Voskanyan](https://arxiv.org/search/?searchtype=author&query=Voskanyan%2C+V), [Fan Wu](https://arxiv.org/search/?searchtype=author&query=Wu%2C+F), [Mari Ashiga](https://arxiv.org/search/?searchtype=author&query=Ashiga%2C+M), [Matthew Truscott](https://arxiv.org/search/?searchtype=author&query=Truscott%2C+M), [Mike Basios](https://arxiv.org/search/?searchtype=author&query=Basios%2C+M), [Leslie Kanthan](https://arxiv.org/search/?searchtype=author&query=Kanthan%2C+L), [Jie Xu](https://arxiv.org/search/?searchtype=author&query=Xu%2C+J), [Zheng Wang](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Z)
+    
+    Abstract: There is a growing interest in leveraging large language models (LLMs) for automated code optimization. However, industrial platforms deploying multiple LLMs face a critical challenge: prompts optimized for one LLM often fail with others, requiring expensive model-specific prompt engineering. This cross-model prompt engineering bottleneck severely limits the practical deployment of multi-LLM optim… ▽ More There is a growing interest in leveraging large language models (LLMs) for automated code optimization. However, industrial platforms deploying multiple LLMs face a critical challenge: prompts optimized for one LLM often fail with others, requiring expensive model-specific prompt engineering. This cross-model prompt engineering bottleneck severely limits the practical deployment of multi-LLM optimization systems in production environments. To address this, we introduce Meta-Prompted Code Optimization (MPCO), a framework that automatically generates high-quality, task-specific prompts across diverse LLMs while maintaining industrial efficiency requirements. MPCO leverages meta-prompting to dynamically synthesize context-aware optimization prompts by integrating project metadata, task requirements, and LLM-specific contexts, and it seamlessly deploys on the ARTEMIS industrial platform for automated validation and scaling. Our comprehensive evaluation on five real-world codebases with 366 hours of runtime benchmarking demonstrates MPCO's effectiveness: it achieves overall performance improvements up to 19.06% with the best statistical rank across all systems compared to baseline methods. Analysis shows that 96% of the top-performing optimizations stem from meaningful edits. Through systematic ablation studies and meta-prompter sensitivity analysis, we identify that comprehensive context integration is essential for effective meta-prompting, and that all three major LLMs can serve effectively as meta-prompters, providing actionable insights for industrial practitioners. △ Less
+    
+    Submitted 2 August, 2025; originally announced August 2025.
+    
+    Comments: Submitted to ASE'25 Industry Showcase
+    
+3.  [arXiv:2507.16753](https://arxiv.org/abs/2507.16753)  \[[pdf](https://arxiv.org/pdf/2507.16753), [ps](https://arxiv.org/ps/2507.16753), [other](https://arxiv.org/format/2507.16753)\] 
+    
+    cs.CV
+    
+    CMP: A Composable Meta Prompt for SAM-Based Cross-Domain Few-Shot Segmentation
+    
+    Authors: [Shuai Chen](https://arxiv.org/search/?searchtype=author&query=Chen%2C+S), [Fanman Meng](https://arxiv.org/search/?searchtype=author&query=Meng%2C+F), [Chunjin Yang](https://arxiv.org/search/?searchtype=author&query=Yang%2C+C), [Haoran Wei](https://arxiv.org/search/?searchtype=author&query=Wei%2C+H), [Chenhao Wu](https://arxiv.org/search/?searchtype=author&query=Wu%2C+C), [Qingbo Wu](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Q), [Hongliang Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+H)
+    
+    Abstract: Cross-Domain Few-Shot Segmentation (CD-FSS) remains challenging due to limited data and domain shifts. Recent foundation models like the Segment Anything Model (SAM) have shown remarkable zero-shot generalization capability in general segmentation tasks, making it a promising solution for few-shot scenarios. However, adapting SAM to CD-FSS faces two critical challenges: reliance on manual prompt a… ▽ More Cross-Domain Few-Shot Segmentation (CD-FSS) remains challenging due to limited data and domain shifts. Recent foundation models like the Segment Anything Model (SAM) have shown remarkable zero-shot generalization capability in general segmentation tasks, making it a promising solution for few-shot scenarios. However, adapting SAM to CD-FSS faces two critical challenges: reliance on manual prompt and limited cross-domain ability. Therefore, we propose the Composable Meta-Prompt (CMP) framework that introduces three key modules: (i) the Reference Complement and Transformation (RCT) module for semantic expansion, (ii) the Composable Meta-Prompt Generation (CMPG) module for automated meta-prompt synthesis, and (iii) the Frequency-Aware Interaction (FAI) module for domain discrepancy mitigation. Evaluations across four cross-domain datasets demonstrate CMP's state-of-the-art performance, achieving 71.8\\% and 74.5\\% mIoU in 1-shot and 5-shot scenarios respectively. △ Less
+    
+    Submitted 22 July, 2025; originally announced July 2025.
+    
+    Comments: 3 figures
+    
+4.  [arXiv:2507.16672](https://arxiv.org/abs/2507.16672)  \[[pdf](https://arxiv.org/pdf/2507.16672)\] 
+    
+    cs.LG cs.AI
+    
+    Meta\-Learning for Cold-Start Personalization in Prompt\-Tuned LLMs
+    
+    Authors: [Yushang Zhao](https://arxiv.org/search/?searchtype=author&query=Zhao%2C+Y), [Huijie Shen](https://arxiv.org/search/?searchtype=author&query=Shen%2C+H), [Dannier Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+D), [Lu Chang](https://arxiv.org/search/?searchtype=author&query=Chang%2C+L), [Chengrui Zhou](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+C), [Yinuo Yang](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Y)
+    
+    Abstract: Generative, explainable, and flexible recommender systems, derived using Large Language Models (LLM) are promising and poorly adapted to the cold-start user situation, where there is little to no history of interaction. The current solutions i.e. supervised fine-tuning and collaborative filtering are dense-user-item focused and would be expensive to maintain and update. This paper introduces a met… ▽ More Generative, explainable, and flexible recommender systems, derived using Large Language Models (LLM) are promising and poorly adapted to the cold-start user situation, where there is little to no history of interaction. The current solutions i.e. supervised fine-tuning and collaborative filtering are dense-user-item focused and would be expensive to maintain and update. This paper introduces a meta-learning framework, that can be used to perform parameter-efficient prompt-tuning, to effectively personalize LLM-based recommender systems quickly at cold-start. The model learns soft prompt embeddings with first-order (Reptile) and second-order (MAML) optimization by treating each of the users as the tasks. As augmentations to the input tokens, these learnable vectors are the differentiable control variables that represent user behavioral priors. The prompts are meta-optimized through episodic sampling, inner-loop adaptation, and outer-loop generalization. On MovieLens-1M, Amazon Reviews, and Recbole, we can see that our adaptive model outperforms strong baselines in NDCG@10, HR@10, and MRR, and it runs in real-time (i.e., below 300 ms) on consumer GPUs. Zero-history personalization is also supported by this scalable solution, and its 275 ms rate of adaptation allows successful real-time risk profiling of financial systems by shortening detection latency and improving payment network stability. Crucially, the 275 ms adaptation capability can enable real-time risk profiling for financial institutions, reducing systemic vulnerability detection latency significantly versus traditional compliance checks. By preventing contagion in payment networks (e.g., Fedwire), the framework strengthens national financial infrastructure resilience. △ Less
+    
+    Submitted 22 July, 2025; originally announced July 2025.
+    
+5.  [arXiv:2507.02735](https://arxiv.org/abs/2507.02735)  \[[pdf](https://arxiv.org/pdf/2507.02735), [ps](https://arxiv.org/ps/2507.02735), [other](https://arxiv.org/format/2507.02735)\] 
+    
+    cs.CR cs.AI
+    
+    Meta SecAlign: A Secure Foundation LLM Against Prompt Injection Attacks
+    
+    Authors: [Sizhe Chen](https://arxiv.org/search/?searchtype=author&query=Chen%2C+S), [Arman Zharmagambetov](https://arxiv.org/search/?searchtype=author&query=Zharmagambetov%2C+A), [David Wagner](https://arxiv.org/search/?searchtype=author&query=Wagner%2C+D), [Chuan Guo](https://arxiv.org/search/?searchtype=author&query=Guo%2C+C)
+    
+    Abstract: Prompt injection attacks pose a significant security threat to LLM-integrated applications. Model-level defenses have shown strong effectiveness, but are currently deployed into commercial-grade models in a closed-source manner. We believe open-source models are needed by the AI security community, where co-development of attacks and defenses through open research drives scientific progress in mit… ▽ More Prompt injection attacks pose a significant security threat to LLM-integrated applications. Model-level defenses have shown strong effectiveness, but are currently deployed into commercial-grade models in a closed-source manner. We believe open-source models are needed by the AI security community, where co-development of attacks and defenses through open research drives scientific progress in mitigation against prompt injection attacks. To this end, we develop Meta SecAlign, the first open-source and open-weight LLM with built-in model-level defense that achieves commercial-grade model performance. We provide complete details of our training recipe, which utilizes an improved version of the SOTA SecAlign defense. Evaluations on 9 utility benchmarks and 7 security benchmarks show that Meta SecAlign, despite being trained on a generic instruction-tuning dataset, confers security in unseen downstream tasks, including tool-calling and agentic web navigation, in addition general instruction-following. Our best model -- Meta-SecAlign-70B -- achieves state-of-the-art robustness against prompt injection attacks and comparable utility to closed-source commercial LLM with model-level defense. △ Less
+    
+    Submitted 3 July, 2025; originally announced July 2025.
+    
+6.  [arXiv:2506.06905](https://arxiv.org/abs/2506.06905)  \[[pdf](https://arxiv.org/pdf/2506.06905), [ps](https://arxiv.org/ps/2506.06905), [other](https://arxiv.org/format/2506.06905)\] 
+    
+    cs.AI cs.CL cs.CV cs.LG
+    
+    Meta\-Adaptive Prompt Distillation for Few-Shot Visual Question Answering
+    
+    Authors: [Akash Gupta](https://arxiv.org/search/?searchtype=author&query=Gupta%2C+A), [Amos Storkey](https://arxiv.org/search/?searchtype=author&query=Storkey%2C+A), [Mirella Lapata](https://arxiv.org/search/?searchtype=author&query=Lapata%2C+M)
+    
+    Abstract: Large Multimodal Models (LMMs) often rely on in-context learning (ICL) to perform new tasks with minimal supervision. However, ICL performance, especially in smaller LMMs, is inconsistent and does not always improve monotonically with increasing examples. We hypothesize that this occurs due to the LMM being overwhelmed by additional information present in the image embeddings, which is not require… ▽ More Large Multimodal Models (LMMs) often rely on in-context learning (ICL) to perform new tasks with minimal supervision. However, ICL performance, especially in smaller LMMs, is inconsistent and does not always improve monotonically with increasing examples. We hypothesize that this occurs due to the LMM being overwhelmed by additional information present in the image embeddings, which is not required for the downstream task. To address this, we propose a meta-learning approach that provides an alternative for inducing few-shot capabilities in LMMs, using a fixed set of soft prompts that are distilled from task-relevant image features and can be adapted at test time using a few examples. To facilitate this distillation, we introduce an attention-mapper module that can be easily integrated with the popular LLaVA v1.5 architecture and is jointly learned with soft prompts, enabling task adaptation in LMMs under low-data regimes with just a few gradient steps. Evaluation on the VL-ICL Bench shows that our method consistently outperforms ICL and related prompt-tuning approaches, even under image perturbations, improving task induction and reasoning across visual question answering tasks. △ Less
+    
+    Submitted 10 June, 2025; v1 submitted 7 June, 2025; originally announced June 2025.
+    
+7.  [arXiv:2505.20513](https://arxiv.org/abs/2505.20513)  \[[pdf](https://arxiv.org/pdf/2505.20513), [other](https://arxiv.org/format/2505.20513)\] 
+    
+    cs.CV
+    
+    MetaWriter: Personalized Handwritten Text Recognition Using Meta\-Learned Prompt Tuning
+    
+    Authors: [Wenhao Gu](https://arxiv.org/search/?searchtype=author&query=Gu%2C+W), [Li Gu](https://arxiv.org/search/?searchtype=author&query=Gu%2C+L), [Ching Yee Suen](https://arxiv.org/search/?searchtype=author&query=Suen%2C+C+Y), [Yang Wang](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Y)
+    
+    Abstract: Recent advancements in handwritten text recognition (HTR) have enabled the effective conversion of handwritten text to digital formats. However, achieving robust recognition across diverse writing styles remains challenging. Traditional HTR methods lack writer-specific personalization at test time due to limitations in model architecture and training strategies. Existing attempts to bridge this ga… ▽ More Recent advancements in handwritten text recognition (HTR) have enabled the effective conversion of handwritten text to digital formats. However, achieving robust recognition across diverse writing styles remains challenging. Traditional HTR methods lack writer-specific personalization at test time due to limitations in model architecture and training strategies. Existing attempts to bridge this gap, through gradient-based meta-learning, still require labeled examples and suffer from parameter-inefficient fine-tuning, leading to substantial computational and memory overhead. To overcome these challenges, we propose an efficient framework that formulates personalization as prompt tuning, incorporating an auxiliary image reconstruction task with a self-supervised loss to guide prompt adaptation with unlabeled test-time examples. To ensure self-supervised loss effectively minimizes text recognition error, we leverage meta-learning to learn the optimal initialization of the prompts. As a result, our method allows the model to efficiently capture unique writing styles by updating less than 1% of its parameters and eliminating the need for time-intensive annotation processes. We validate our approach on the RIMES and IAM Handwriting Database benchmarks, where it consistently outperforms previous state-of-the-art methods while using 20x fewer parameters. We believe this represents a significant advancement in personalized handwritten text recognition, paving the way for more reliable and practical deployment in resource-constrained scenarios. △ Less
+    
+    Submitted 26 May, 2025; originally announced May 2025.
+    
+    Comments: CVPR2025
+    
+8.  [arXiv:2505.17010](https://arxiv.org/abs/2505.17010)  \[[pdf](https://arxiv.org/pdf/2505.17010), [ps](https://arxiv.org/ps/2505.17010), [other](https://arxiv.org/format/2505.17010)\] 
+    
+    cs.LG cs.AI stat.ML
+    
+    Understanding Prompt Tuning and In-Context Learning via Meta\-Learning
+    
+    Authors: [Tim Genewein](https://arxiv.org/search/?searchtype=author&query=Genewein%2C+T), [Kevin Wenliang Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+K+W), [Jordi Grau-Moya](https://arxiv.org/search/?searchtype=author&query=Grau-Moya%2C+J), [Anian Ruoss](https://arxiv.org/search/?searchtype=author&query=Ruoss%2C+A), [Laurent Orseau](https://arxiv.org/search/?searchtype=author&query=Orseau%2C+L), [Marcus Hutter](https://arxiv.org/search/?searchtype=author&query=Hutter%2C+M)
+    
+    Abstract: Prompting is one of the main ways to adapt a pretrained model to target tasks. Besides manually constructing prompts, many prompt optimization methods have been proposed in the literature. Method development is mainly empirically driven, with less emphasis on a conceptual understanding of prompting. In this paper we discuss how optimal prompting can be understood through a Bayesian view, which als… ▽ More Prompting is one of the main ways to adapt a pretrained model to target tasks. Besides manually constructing prompts, many prompt optimization methods have been proposed in the literature. Method development is mainly empirically driven, with less emphasis on a conceptual understanding of prompting. In this paper we discuss how optimal prompting can be understood through a Bayesian view, which also implies some fundamental limitations of prompting that can only be overcome by tuning weights. The paper explains in detail how meta-trained neural networks behave as Bayesian predictors over the pretraining distribution, whose hallmark feature is rapid in-context adaptation. Optimal prompting can be studied formally as conditioning these Bayesian predictors, yielding criteria for target tasks where optimal prompting is and is not possible. We support the theory with educational experiments on LSTMs and Transformers, where we compare different versions of prefix-tuning and different weight-tuning methods. We also confirm that soft prefixes, which are sequences of real-valued vectors outside the token alphabet, can lead to very effective prompts for trained and even untrained networks by manipulating activations in ways that are not achievable by hard tokens. This adds an important mechanistic aspect beyond the conceptual Bayesian theory. △ Less
+    
+    Submitted 22 May, 2025; originally announced May 2025.
+    
+9.  [arXiv:2505.09666](https://arxiv.org/abs/2505.09666)  \[[pdf](https://arxiv.org/pdf/2505.09666), [ps](https://arxiv.org/ps/2505.09666), [other](https://arxiv.org/format/2505.09666)\] 
+    
+    cs.CL cs.AI cs.LG
+    
+    System Prompt Optimization with Meta\-Learning
+    
+    Authors: [Yumin Choi](https://arxiv.org/search/?searchtype=author&query=Choi%2C+Y), [Jinheon Baek](https://arxiv.org/search/?searchtype=author&query=Baek%2C+J), [Sung Ju Hwang](https://arxiv.org/search/?searchtype=author&query=Hwang%2C+S+J)
+    
+    Abstract: Large Language Models (LLMs) have shown remarkable capabilities, with optimizing their input prompts playing a pivotal role in maximizing their performance. However, while LLM prompts consist of both the task-agnostic system prompts and task-specific user prompts, existing work on prompt optimization has focused on user prompts specific to individual queries or tasks, and largely overlooked the sy… ▽ More Large Language Models (LLMs) have shown remarkable capabilities, with optimizing their input prompts playing a pivotal role in maximizing their performance. However, while LLM prompts consist of both the task-agnostic system prompts and task-specific user prompts, existing work on prompt optimization has focused on user prompts specific to individual queries or tasks, and largely overlooked the system prompt that is, once optimized, applicable across different tasks and domains. Motivated by this, we introduce the novel problem of bilevel system prompt optimization, whose objective is to design system prompts that are robust to diverse user prompts and transferable to unseen tasks. To tackle this problem, we then propose a meta-learning framework, which meta-learns the system prompt by optimizing it over various user prompts across multiple datasets, while simultaneously updating the user prompts in an iterative manner to ensure synergy between them. We conduct experiments on 14 unseen datasets spanning 5 different domains, on which we show that our approach produces system prompts that generalize effectively to diverse user prompts. Also, our findings reveal that the optimized system prompt enables rapid adaptation even to unseen tasks, requiring fewer optimization steps for test-time user prompts while achieving improved performance. △ Less
+    
+    Submitted 14 May, 2025; originally announced May 2025.
+    
+10.  [arXiv:2505.09265](https://arxiv.org/abs/2505.09265)  \[[pdf](https://arxiv.org/pdf/2505.09265), [ps](https://arxiv.org/ps/2505.09265), [other](https://arxiv.org/format/2505.09265)\] 
+    
+    cs.CV cs.AI
+    
+    MetaUAS: Universal Anomaly Segmentation with One-Prompt Meta\-Learning
+    
+    Authors: [Bin-Bin Gao](https://arxiv.org/search/?searchtype=author&query=Gao%2C+B)
+    
+    Abstract: Zero- and few-shot visual anomaly segmentation relies on powerful vision-language models that detect unseen anomalies using manually designed textual prompts. However, visual representations are inherently independent of language. In this paper, we explore the potential of a pure visual foundation model as an alternative to widely used vision-language models for universal visual anomaly segmentati… ▽ More Zero- and few-shot visual anomaly segmentation relies on powerful vision-language models that detect unseen anomalies using manually designed textual prompts. However, visual representations are inherently independent of language. In this paper, we explore the potential of a pure visual foundation model as an alternative to widely used vision-language models for universal visual anomaly segmentation. We present a novel paradigm that unifies anomaly segmentation into change segmentation. This paradigm enables us to leverage large-scale synthetic image pairs, featuring object-level and local region changes, derived from existing image datasets, which are independent of target anomaly datasets. We propose a one-prompt Meta-learning framework for Universal Anomaly Segmentation (MetaUAS) that is trained on this synthetic dataset and then generalizes well to segment any novel or unseen visual anomalies in the real world. To handle geometrical variations between prompt and query images, we propose a soft feature alignment module that bridges paired-image change perception and single-image semantic segmentation. This is the first work to achieve universal anomaly segmentation using a pure vision model without relying on special anomaly detection datasets and pre-trained visual-language models. Our method effectively and efficiently segments any anomalies with only one normal image prompt and enjoys training-free without guidance from language. Our MetaUAS significantly outperforms previous zero-shot, few-shot, and even full-shot anomaly segmentation methods. The code and pre-trained models are available at https://github.com/gaobb/MetaUAS. △ Less
+    
+    Submitted 14 May, 2025; originally announced May 2025.
+    
+    Comments: Accepted by NeurIPS 2024
+    
+11.  [arXiv:2505.09024](https://arxiv.org/abs/2505.09024)  \[[pdf](https://arxiv.org/pdf/2505.09024)\] 
+    
+    cs.AI cs.CL cs.LG
+    
+    Automated Meta Prompt Engineering for Alignment with the Theory of Mind
+    
+    Authors: [Aaron Baughman](https://arxiv.org/search/?searchtype=author&query=Baughman%2C+A), [Rahul Agarwal](https://arxiv.org/search/?searchtype=author&query=Agarwal%2C+R), [Eduardo Morales](https://arxiv.org/search/?searchtype=author&query=Morales%2C+E), [Gozde Akay](https://arxiv.org/search/?searchtype=author&query=Akay%2C+G)
+    
+    Abstract: We introduce a method of meta-prompting that jointly produces fluent text for complex tasks while optimizing the similarity of neural states between a human's mental expectation and a Large Language Model's (LLM) neural processing. A technique of agentic reinforcement learning is applied, in which an LLM as a Judge (LLMaaJ) teaches another LLM, through in-context learning, how to produce content b… ▽ More We introduce a method of meta-prompting that jointly produces fluent text for complex tasks while optimizing the similarity of neural states between a human's mental expectation and a Large Language Model's (LLM) neural processing. A technique of agentic reinforcement learning is applied, in which an LLM as a Judge (LLMaaJ) teaches another LLM, through in-context learning, how to produce content by interpreting the intended and unintended generated text traits. To measure human mental beliefs around content production, users modify long form AI-generated text articles before publication at the US Open 2024 tennis Grand Slam. Now, an LLMaaJ can solve the Theory of Mind (ToM) alignment problem by anticipating and including human edits within the creation of text from an LLM. Throughout experimentation and by interpreting the results of a live production system, the expectations of human content reviewers had 100% of alignment with AI 53.8% of the time with an average iteration count of 4.38. The geometric interpretation of content traits such as factualness, novelty, repetitiveness, and relevancy over a Hilbert vector space combines spatial volume (all trait importance) with vertices alignment (individual trait relevance) enabled the LLMaaJ to optimize on Human ToM. This resulted in an increase in content quality by extending the coverage of tennis action. Our work that was deployed at the US Open 2024 has been used across other live events within sports and entertainment. △ Less
+    
+    Submitted 13 May, 2025; originally announced May 2025.
+    
+    Comments: 9 pages, 6 figures, 3 tables
+    
+12.  [arXiv:2505.05684](https://arxiv.org/abs/2505.05684)  \[[pdf](https://arxiv.org/pdf/2505.05684), [other](https://arxiv.org/format/2505.05684)\] 
+    
+    cs.AI cs.CL cs.LG
+    
+    Prompted Meta\-Learning for Few-shot Knowledge Graph Completion
+    
+    Authors: [Han Wu](https://arxiv.org/search/?searchtype=author&query=Wu%2C+H), [Jie Yin](https://arxiv.org/search/?searchtype=author&query=Yin%2C+J)
+    
+    Abstract: Few-shot knowledge graph completion (KGC) has obtained significant attention due to its practical applications in real-world scenarios, where new knowledge often emerges with limited available data. While most existing methods for few-shot KGC have predominantly focused on leveraging relational information, rich semantics inherent in KGs have been largely overlooked. To address this gap, we propos… ▽ More Few-shot knowledge graph completion (KGC) has obtained significant attention due to its practical applications in real-world scenarios, where new knowledge often emerges with limited available data. While most existing methods for few-shot KGC have predominantly focused on leveraging relational information, rich semantics inherent in KGs have been largely overlooked. To address this gap, we propose a novel prompted meta-learning (PromptMeta) framework that seamlessly integrates meta-semantics with relational information for few-shot KGC. PrompMeta has two key innovations: (1) a meta-semantic prompt pool that captures and consolidates high-level meta-semantics, enabling effective knowledge transfer and adaptation to rare and newly emerging relations. (2) a learnable fusion prompt that dynamically combines meta-semantic information with task-specific relational information tailored to different few-shot tasks. Both components are optimized together with model parameters within a meta-learning framework. Extensive experiments on two benchmark datasets demonstrate the effectiveness of our approach. △ Less
+    
+    Submitted 8 May, 2025; originally announced May 2025.
+    
+13.  [arXiv:2505.03332](https://arxiv.org/abs/2505.03332)  \[[pdf](https://arxiv.org/pdf/2505.03332)\] 
+    
+    cs.AI physics.chem-ph
+    
+    AI-Driven Scholarly Peer Review via Persistent Workflow Prompting, Meta\-Prompting, and Meta\-Reasoning
+    
+    Authors: [Evgeny Markhasin](https://arxiv.org/search/?searchtype=author&query=Markhasin%2C+E)
+    
+    Abstract: Critical peer review of scientific manuscripts presents a significant challenge for Large Language Models (LLMs), partly due to data limitations and the complexity of expert reasoning. This report introduces Persistent Workflow Prompting (PWP), a potentially broadly applicable prompt engineering methodology designed to bridge this gap using standard LLM chat interfaces (zero-code, no APIs). We pre… ▽ More Critical peer review of scientific manuscripts presents a significant challenge for Large Language Models (LLMs), partly due to data limitations and the complexity of expert reasoning. This report introduces Persistent Workflow Prompting (PWP), a potentially broadly applicable prompt engineering methodology designed to bridge this gap using standard LLM chat interfaces (zero-code, no APIs). We present a proof-of-concept PWP prompt for the critical analysis of experimental chemistry manuscripts, featuring a hierarchical, modular architecture (structured via Markdown) that defines detailed analysis workflows. We develop this PWP prompt through iterative application of meta-prompting techniques and meta-reasoning aimed at systematically codifying expert review workflows, including tacit knowledge. Submitted once at the start of a session, this PWP prompt equips the LLM with persistent workflows triggered by subsequent queries, guiding modern reasoning LLMs through systematic, multimodal evaluations. Demonstrations show the PWP-guided LLM identifying major methodological flaws in a test case while mitigating LLM input bias and performing complex tasks, including distinguishing claims from evidence, integrating text/photo/figure analysis to infer parameters, executing quantitative feasibility checks, comparing estimates against claims, and assessing a priori plausibility. To ensure transparency and facilitate replication, we provide full prompts, detailed demonstration analyses, and logs of interactive chats as supplementary resources. Beyond the specific application, this work offers insights into the meta-development process itself, highlighting the potential of PWP, informed by detailed workflow formalization, to enable sophisticated analysis using readily available LLMs for complex scientific tasks. △ Less
+    
+    Submitted 8 July, 2025; v1 submitted 6 May, 2025; originally announced May 2025.
+    
+    Comments: 23 pages, 37 pages (references and appendixes)
+    
+14.  [arXiv:2504.15921](https://arxiv.org/abs/2504.15921)  \[[pdf](https://arxiv.org/pdf/2504.15921), [other](https://arxiv.org/format/2504.15921)\] 
+    
+    cs.CV
+    
+    ViSMaP: Unsupervised Hour-long Video Summarisation by Meta\-Prompting
+    
+    Authors: [Jian Hu](https://arxiv.org/search/?searchtype=author&query=Hu%2C+J), [Dimitrios Korkinof](https://arxiv.org/search/?searchtype=author&query=Korkinof%2C+D), [Shaogang Gong](https://arxiv.org/search/?searchtype=author&query=Gong%2C+S), [Mariano Beguerisse-Diaz](https://arxiv.org/search/?searchtype=author&query=Beguerisse-Diaz%2C+M)
+    
+    Abstract: We introduce ViSMap: Unsupervised Video Summarisation by Meta Prompting, a system to summarise hour long videos with no-supervision. Most existing video understanding models work well on short videos of pre-segmented events, yet they struggle to summarise longer videos where relevant events are sparsely distributed and not pre-segmented. Moreover, long-form video understanding often relies on supe… ▽ More We introduce ViSMap: Unsupervised Video Summarisation by Meta Prompting, a system to summarise hour long videos with no-supervision. Most existing video understanding models work well on short videos of pre-segmented events, yet they struggle to summarise longer videos where relevant events are sparsely distributed and not pre-segmented. Moreover, long-form video understanding often relies on supervised hierarchical training that needs extensive annotations which are costly, slow and prone to inconsistency. With ViSMaP we bridge the gap between short videos (where annotated data is plentiful) and long ones (where it's not). We rely on LLMs to create optimised pseudo-summaries of long videos using segment descriptions from short ones. These pseudo-summaries are used as training data for a model that generates long-form video summaries, bypassing the need for expensive annotations of long videos. Specifically, we adopt a meta-prompting strategy to iteratively generate and refine creating pseudo-summaries of long videos. The strategy leverages short clip descriptions obtained from a supervised short video model to guide the summary. Each iteration uses three LLMs working in sequence: one to generate the pseudo-summary from clip descriptions, another to evaluate it, and a third to optimise the prompt of the generator. This iteration is necessary because the quality of the pseudo-summaries is highly dependent on the generator prompt, and varies widely among videos. We evaluate our summaries extensively on multiple datasets; our results show that ViSMaP achieves performance comparable to fully supervised state-of-the-art models while generalising across domains without sacrificing performance. Code will be released upon publication. △ Less
+    
+    Submitted 22 April, 2025; originally announced April 2025.
+    
+15.  [arXiv:2504.12563](https://arxiv.org/abs/2504.12563)  \[[pdf](https://arxiv.org/pdf/2504.12563), [ps](https://arxiv.org/ps/2504.12563), [other](https://arxiv.org/format/2504.12563)\] 
+    
+    cs.CL cs.AI cs.LG
+    
+    MetaSynth: Meta\-Prompting\-Driven Agentic Scaffolds for Diverse Synthetic Data Generation
+    
+    Authors: [Haris Riaz](https://arxiv.org/search/?searchtype=author&query=Riaz%2C+H), [Sourav Bhabesh](https://arxiv.org/search/?searchtype=author&query=Bhabesh%2C+S), [Vinayak Arannil](https://arxiv.org/search/?searchtype=author&query=Arannil%2C+V), [Miguel Ballesteros](https://arxiv.org/search/?searchtype=author&query=Ballesteros%2C+M), [Graham Horwood](https://arxiv.org/search/?searchtype=author&query=Horwood%2C+G)
+    
+    Abstract: Recent smaller language models such Phi-3.5 and Phi-4 rely on synthetic data generated using larger Language models. Questions remain about leveraging synthetic data for other use cases, such as adapting LLMs to specific domains. A key limitation of synthetic data is low diversity, which negatively impacts its downstream applicability for improving other models. To address this, we propose MetaSyn… ▽ More Recent smaller language models such Phi-3.5 and Phi-4 rely on synthetic data generated using larger Language models. Questions remain about leveraging synthetic data for other use cases, such as adapting LLMs to specific domains. A key limitation of synthetic data is low diversity, which negatively impacts its downstream applicability for improving other models. To address this, we propose MetaSynth, a method for generating synthetic data that enhances diversity through meta-prompting, where a language model orchestrates multiple "expert" LLM agents to collaboratively generate data. Using only 25 million tokens of synthetic data generated with MetaSynth, we successfully adapt a well-trained LLM (Mistral-7B-v0.3) to two specialized domains-Finance and Biomedicine-without compromising the capabilities of the resulting model in general tasks. In addition, we evaluate the diversity of our synthetic data using seven automated metrics, and find that it approaches the diversity of LLM pre-training corpora. Continually pre-training Mistral-7B-v0.3 with MetaSynth notably outperforms the base LLM, showing improvements of up to 4.08% in Finance and 13.75% in Biomedicine. The same model shows degraded performance when trained on data generated using a template prompt, even when the template includes prior generations and varying In-Context exemplars of real data. Our findings suggest that a few million tokens of diverse synthetic data without mixing any real data, is sufficient for effective domain adaptation when using MetaSynth. △ Less
+    
+    Submitted 28 June, 2025; v1 submitted 16 April, 2025; originally announced April 2025.
+    
+    Comments: 33 pages, 17 figures. Findings of ACL 2025
+    
+16.  [arXiv:2504.08823](https://arxiv.org/abs/2504.08823)  \[[pdf](https://arxiv.org/pdf/2504.08823), [other](https://arxiv.org/format/2504.08823)\] 
+    
+    cs.LG cs.AI cs.CV
+    
+    FM-LoRA: Factorized Low-Rank Meta\-Prompting for Continual Learning
+    
+    Authors: [Xiaobing Yu](https://arxiv.org/search/?searchtype=author&query=Yu%2C+X), [Jin Yang](https://arxiv.org/search/?searchtype=author&query=Yang%2C+J), [Xiao Wu](https://arxiv.org/search/?searchtype=author&query=Wu%2C+X), [Peijie Qiu](https://arxiv.org/search/?searchtype=author&query=Qiu%2C+P), [Xiaofeng Liu](https://arxiv.org/search/?searchtype=author&query=Liu%2C+X)
+    
+    Abstract: How to adapt a pre-trained model continuously for sequential tasks with different prediction class labels and domains and finally learn a generalizable model across diverse tasks is a long-lasting challenge. Continual learning (CL) has emerged as a promising approach to leverage pre-trained models (e.g., Transformers) for sequential tasks. While many existing CL methods incrementally store additio… ▽ More How to adapt a pre-trained model continuously for sequential tasks with different prediction class labels and domains and finally learn a generalizable model across diverse tasks is a long-lasting challenge. Continual learning (CL) has emerged as a promising approach to leverage pre-trained models (e.g., Transformers) for sequential tasks. While many existing CL methods incrementally store additional learned structures, such as Low-Rank Adaptation (LoRA) adapters or prompts and sometimes even preserve features from previous samples to maintain performance. This leads to unsustainable parameter growth and escalating storage costs as the number of tasks increases. Moreover, current approaches often lack task similarity awareness, which further hinders the models ability to effectively adapt to new tasks without interfering with previously acquired knowledge. To address these challenges, we propose FM-LoRA, a novel and efficient low-rank adaptation method that integrates both a dynamic rank selector (DRS) and dynamic meta-prompting (DMP). This framework allocates model capacity more effectively across tasks by leveraging a shared low-rank subspace critical for preserving knowledge, thereby avoiding continual parameter expansion. Extensive experiments on various CL benchmarks, including ImageNet-R, CIFAR100, and CUB200 for class-incremental learning (CIL), and DomainNet for domain-incremental learning (DIL), with Transformers backbone demonstrate that FM-LoRA effectively mitigates catastrophic forgetting while delivering robust performance across a diverse range of tasks and domains. △ Less
+    
+    Submitted 9 April, 2025; originally announced April 2025.
+    
+    Comments: 8 Pages, 4 figures
+    
+17.  [arXiv:2502.00728](https://arxiv.org/abs/2502.00728)  \[[pdf](https://arxiv.org/pdf/2502.00728), [other](https://arxiv.org/format/2502.00728)\] 
+    
+    cs.LG
+    
+    Meta\-Prompt Optimization for LLM-Based Sequential Decision Making
+    
+    Authors: [Mingze Kong](https://arxiv.org/search/?searchtype=author&query=Kong%2C+M), [Zhiyong Wang](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Z), [Yao Shu](https://arxiv.org/search/?searchtype=author&query=Shu%2C+Y), [Zhongxiang Dai](https://arxiv.org/search/?searchtype=author&query=Dai%2C+Z)
+    
+    Abstract: Large language models (LLMs) have recently been employed as agents to solve sequential decision-making tasks such as Bayesian optimization and multi-armed bandits (MAB). These works usually adopt an LLM for sequential action selection by providing it with a fixed, manually designed meta-prompt. However, numerous previous works have found that the prompt has a significant impact on the performance… ▽ More Large language models (LLMs) have recently been employed as agents to solve sequential decision-making tasks such as Bayesian optimization and multi-armed bandits (MAB). These works usually adopt an LLM for sequential action selection by providing it with a fixed, manually designed meta-prompt. However, numerous previous works have found that the prompt has a significant impact on the performance of the LLM, which calls for a method to automatically optimize the meta-prompt for LLM-based agents. Unfortunately, the non-stationarity in the reward observations during LLM-based sequential decision-making makes meta-prompt optimization highly challenging. To address this challenge, we draw inspirations from adversarial bandit algorithms, which are inherently capable of handling non-stationary reward observations. Building on this foundation, we propose our EXPonential-weight algorithm for prompt Optimization} (EXPO) to automatically optimize the task description and meta-instruction in the meta-prompt for LLM-based agents. We also extend EXPO to additionally optimize the exemplars (i.e., history of interactions) in the meta-prompt to further enhance the performance, hence introducing our EXPO-ES algorithm. We use extensive experiments to show that our algorithms significantly improve the performance of LLM-based sequential decision-making. △ Less
+    
+    Submitted 2 February, 2025; originally announced February 2025.
+    
+    Comments: Preprint
+    
+18.  [arXiv:2412.18342](https://arxiv.org/abs/2412.18342)  \[[pdf](https://arxiv.org/pdf/2412.18342), [other](https://arxiv.org/format/2412.18342)\] 
+    
+    cs.CV cs.LG eess.IV
+    
+    Mitigating Label Noise using Prompt\-Based Hyperbolic Meta\-Learning in Open-Set Domain Generalization
+    
+    Authors: [Kunyu Peng](https://arxiv.org/search/?searchtype=author&query=Peng%2C+K), [Di Wen](https://arxiv.org/search/?searchtype=author&query=Wen%2C+D), [Sarfraz M. Saquib](https://arxiv.org/search/?searchtype=author&query=Saquib%2C+S+M), [Yufan Chen](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Y), [Junwei Zheng](https://arxiv.org/search/?searchtype=author&query=Zheng%2C+J), [David Schneider](https://arxiv.org/search/?searchtype=author&query=Schneider%2C+D), [Kailun Yang](https://arxiv.org/search/?searchtype=author&query=Yang%2C+K), [Jiamin Wu](https://arxiv.org/search/?searchtype=author&query=Wu%2C+J), [Alina Roitberg](https://arxiv.org/search/?searchtype=author&query=Roitberg%2C+A), [Rainer Stiefelhagen](https://arxiv.org/search/?searchtype=author&query=Stiefelhagen%2C+R)
+    
+    Abstract: Open-Set Domain Generalization (OSDG) is a challenging task requiring models to accurately predict familiar categories while minimizing confidence for unknown categories to effectively reject them in unseen domains. While the OSDG field has seen considerable advancements, the impact of label noise--a common issue in real-world datasets--has been largely overlooked. Label noise can mislead model op… ▽ More Open-Set Domain Generalization (OSDG) is a challenging task requiring models to accurately predict familiar categories while minimizing confidence for unknown categories to effectively reject them in unseen domains. While the OSDG field has seen considerable advancements, the impact of label noise--a common issue in real-world datasets--has been largely overlooked. Label noise can mislead model optimization, thereby exacerbating the challenges of open-set recognition in novel domains. In this study, we take the first step towards addressing Open-Set Domain Generalization under Noisy Labels (OSDG-NL) by constructing dedicated benchmarks derived from widely used OSDG datasets, including PACS and DigitsDG. We evaluate baseline approaches by integrating techniques from both label denoising and OSDG methodologies, highlighting the limitations of existing strategies in handling label noise effectively. To address these limitations, we propose HyProMeta, a novel framework that integrates hyperbolic category prototypes for label noise-aware meta-learning alongside a learnable new-category agnostic prompt designed to enhance generalization to unseen classes. Our extensive experiments demonstrate the superior performance of HyProMeta compared to state-of-the-art methods across the newly established benchmarks. The source code of this work is released at https://github.com/KPeng9510/HyProMeta. △ Less
+    
+    Submitted 24 December, 2024; originally announced December 2024.
+    
+    Comments: The source code of this work is released at https://github.com/KPeng9510/HyProMeta
+    
+19.  [arXiv:2412.10582](https://arxiv.org/abs/2412.10582)  \[[pdf](https://arxiv.org/pdf/2412.10582), [other](https://arxiv.org/format/2412.10582)\] 
+    
+    cs.CL
+    
+    WHAT-IF: Exploring Branching Narratives by Meta\-Prompting Large Language Models
+    
+    Authors: [Runsheng "Anson" Huang](https://arxiv.org/search/?searchtype=author&query=Huang%2C+R+%22), [Lara J. Martin](https://arxiv.org/search/?searchtype=author&query=Martin%2C+L+J), [Chris Callison-Burch](https://arxiv.org/search/?searchtype=author&query=Callison-Burch%2C+C)
+    
+    Abstract: WHAT-IF -- Writing a Hero's Alternate Timeline through Interactive Fiction -- is a system that uses zero-shot meta-prompting to create branching narratives from a prewritten story. Played as an interactive fiction (IF) game, WHAT-IF lets the player choose between decisions that the large language model (LLM) GPT-4 generates as possible branches in the story. Starting with an existing linear plot a… ▽ More WHAT-IF -- Writing a Hero's Alternate Timeline through Interactive Fiction -- is a system that uses zero-shot meta-prompting to create branching narratives from a prewritten story. Played as an interactive fiction (IF) game, WHAT-IF lets the player choose between decisions that the large language model (LLM) GPT-4 generates as possible branches in the story. Starting with an existing linear plot as input, a branch is created at each key decision taken by the main character. By meta-prompting the LLM to consider the major plot points from the story, the system produces coherent and well-structured alternate storylines. WHAT-IF stores the branching plot tree in a graph which helps it to both keep track of the story for prompting and maintain the structure for the final IF system. A video demo of our system can be found here: https://youtu.be/8vBqjqtupcc. △ Less
+    
+    Submitted 17 December, 2024; v1 submitted 13 December, 2024; originally announced December 2024.
+    
+20.  [arXiv:2409.05381](https://arxiv.org/abs/2409.05381)  \[[pdf](https://arxiv.org/pdf/2409.05381), [other](https://arxiv.org/format/2409.05381)\] 
+    
+    cs.CV
+    
+    Boosting CLIP Adaptation for Image Quality Assessment via Meta\-Prompt Learning and Gradient Regularization
+    
+    Authors: [Xudong Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+X), [Zihao Huang](https://arxiv.org/search/?searchtype=author&query=Huang%2C+Z), [Runze Hu](https://arxiv.org/search/?searchtype=author&query=Hu%2C+R), [Yan Zhang](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Y), [Liujuan Cao](https://arxiv.org/search/?searchtype=author&query=Cao%2C+L), [Rongrong Ji](https://arxiv.org/search/?searchtype=author&query=Ji%2C+R)
+    
+    Abstract: Image Quality Assessment (IQA) remains an unresolved challenge in the field of computer vision, due to complex distortion conditions, diverse image content, and limited data availability. The existing Blind IQA (BIQA) methods heavily rely on extensive human annotations to train models, which is both labor-intensive and costly due to the demanding nature of creating IQA datasets. To mitigate the de… ▽ More Image Quality Assessment (IQA) remains an unresolved challenge in the field of computer vision, due to complex distortion conditions, diverse image content, and limited data availability. The existing Blind IQA (BIQA) methods heavily rely on extensive human annotations to train models, which is both labor-intensive and costly due to the demanding nature of creating IQA datasets. To mitigate the dependence on labeled samples, this paper introduces a novel Gradient-Regulated Meta-Prompt IQA Framework (GRMP-IQA). This framework aims to fast adapt the powerful visual-language pre-trained model, CLIP, to downstream IQA tasks, significantly improving accuracy in scenarios with limited data. Specifically, the GRMP-IQA comprises two key modules: Meta-Prompt Pre-training Module and Quality-Aware Gradient Regularization. The Meta Prompt Pre-training Module leverages a meta-learning paradigm to pre-train soft prompts with shared meta-knowledge across different distortions, enabling rapid adaptation to various IQA tasks. On the other hand, the Quality-Aware Gradient Regularization is designed to adjust the update gradients during fine-tuning, focusing the model's attention on quality-relevant features and preventing overfitting to semantic information. Extensive experiments on five standard BIQA datasets demonstrate the superior performance to the state-of-the-art BIQA methods under limited data setting, i.e., achieving SRCC values of 0.836 (vs. 0.760 on LIVEC) and 0.853 (vs. 0.812 on KonIQ). Notably, utilizing just 20\\% of the training data, our GRMP-IQA outperforms most existing fully supervised BIQA methods. △ Less
+    
+    Submitted 9 September, 2024; originally announced September 2024.
+    
+21.  [arXiv:2407.18920](https://arxiv.org/abs/2407.18920)  \[[pdf](https://arxiv.org/pdf/2407.18920), [other](https://arxiv.org/format/2407.18920)\] 
+    
+    cs.CL
+    
+    Optimising Hard Prompts with Few-Shot Meta\-Prompting
+    
+    Authors: [Sayash Raaj Hiraou](https://arxiv.org/search/?searchtype=author&query=Hiraou%2C+S+R)
+    
+    Abstract: Prompting is a flexible and adaptable way of providing instructions to a Large Language Model (LLM). Contextual prompts include context in the form of a document or dialogue along with the natural language instructions to the LLM, often constraining the LLM to restrict facts to that of the given context while complying with the instructions. Masking the context, it acts as template for prompts. In… ▽ More Prompting is a flexible and adaptable way of providing instructions to a Large Language Model (LLM). Contextual prompts include context in the form of a document or dialogue along with the natural language instructions to the LLM, often constraining the LLM to restrict facts to that of the given context while complying with the instructions. Masking the context, it acts as template for prompts. In this paper, we present an iterative method to generate better templates using an LLM from an existing set of prompt templates without revealing the context to the LLM. Multiple methods of optimising prompts using the LLM itself are explored to check the effect of few shot sampling methods on iterative propagation while maintaining linguistic styles and syntax on optimisation of prompt templates, yielding a 103.87% improvement using the best performing method. Comparison of the results of multiple contextual tasks demonstrate the ability of LLMs to maintain syntax while learning to replicate linguistic styles. Additionally, the effect on the output with different methods of prompt template generation is shown. △ Less
+    
+    Submitted 9 July, 2024; originally announced July 2024.
+    
+22.  [arXiv:2407.11188](https://arxiv.org/abs/2407.11188)  \[[pdf](https://arxiv.org/pdf/2407.11188), [other](https://arxiv.org/format/2407.11188)\] 
+    
+    cs.CV
+    
+    Efficient In-Context Medical Segmentation with Meta\-driven Visual Prompt Selection
+    
+    Authors: [Chenwei Wu](https://arxiv.org/search/?searchtype=author&query=Wu%2C+C), [David Restrepo](https://arxiv.org/search/?searchtype=author&query=Restrepo%2C+D), [Zitao Shuai](https://arxiv.org/search/?searchtype=author&query=Shuai%2C+Z), [Zhongming Liu](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Z), [Liyue Shen](https://arxiv.org/search/?searchtype=author&query=Shen%2C+L)
+    
+    Abstract: In-context learning (ICL) with Large Vision Models (LVMs) presents a promising avenue in medical image segmentation by reducing the reliance on extensive labeling. However, the ICL performance of LVMs highly depends on the choices of visual prompts and suffers from domain shifts. While existing works leveraging LVMs for medical tasks have focused mainly on model-centric approaches like fine-tuning… ▽ More In-context learning (ICL) with Large Vision Models (LVMs) presents a promising avenue in medical image segmentation by reducing the reliance on extensive labeling. However, the ICL performance of LVMs highly depends on the choices of visual prompts and suffers from domain shifts. While existing works leveraging LVMs for medical tasks have focused mainly on model-centric approaches like fine-tuning, we study an orthogonal data-centric perspective on how to select good visual prompts to facilitate generalization to medical domain. In this work, we propose a label-efficient in-context medical segmentation method by introducing a novel Meta-driven Visual Prompt Selection mechanism (MVPS), where a prompt retriever obtained from a meta-learning framework actively selects the optimal images as prompts to promote model performance and generalizability. Evaluated on 8 datasets and 4 tasks across 3 medical imaging modalities, our proposed approach demonstrates consistent gains over existing methods under different scenarios, improving both computational and label efficiency. Finally, we show that MVPS is a flexible, finetuning-free module that could be easily plugged into different backbones and combined with other model-centric approaches. △ Less
+    
+    Submitted 15 July, 2024; originally announced July 2024.
+    
+23.  [arXiv:2407.04066](https://arxiv.org/abs/2407.04066)  \[[pdf](https://arxiv.org/pdf/2407.04066), [ps](https://arxiv.org/ps/2407.04066), [other](https://arxiv.org/format/2407.04066)\] 
+    
+    cs.CV
+    
+    E2MPL:An Enduring and Efficient Meta Prompt Learning Framework for Few-shot Unsupervised Domain Adaptation
+    
+    Authors: [Wanqi Yang](https://arxiv.org/search/?searchtype=author&query=Yang%2C+W), [Haoran Wang](https://arxiv.org/search/?searchtype=author&query=Wang%2C+H), [Lei Wang](https://arxiv.org/search/?searchtype=author&query=Wang%2C+L), [Ge Song](https://arxiv.org/search/?searchtype=author&query=Song%2C+G), [Ming Yang](https://arxiv.org/search/?searchtype=author&query=Yang%2C+M), [Yang Gao](https://arxiv.org/search/?searchtype=author&query=Gao%2C+Y)
+    
+    Abstract: Few-shot unsupervised domain adaptation (FS-UDA) leverages a limited amount of labeled data from a source domain to enable accurate classification in an unlabeled target domain. Despite recent advancements, current approaches of FS-UDA continue to confront a major challenge: models often demonstrate instability when adapted to new FS-UDA tasks and necessitate considerable time investment. To addre… ▽ More Few-shot unsupervised domain adaptation (FS-UDA) leverages a limited amount of labeled data from a source domain to enable accurate classification in an unlabeled target domain. Despite recent advancements, current approaches of FS-UDA continue to confront a major challenge: models often demonstrate instability when adapted to new FS-UDA tasks and necessitate considerable time investment. To address these challenges, we put forward a novel framework called Enduring and Efficient Meta-Prompt Learning (E2MPL) for FS-UDA. Within this framework, we utilize the pre-trained CLIP model as the backbone of feature learning. Firstly, we design domain-shared prompts, consisting of virtual tokens, which primarily capture meta-knowledge from a wide range of meta-tasks to mitigate the domain gaps. Secondly, we develop a task prompt learning network that adaptively learns task-specific specific prompts with the goal of achieving fast and stable task generalization. Thirdly, we formulate the meta-prompt learning process as a bilevel optimization problem, consisting of (outer) meta-prompt learner and (inner) task-specific classifier and domain adapter. Also, the inner objective of each meta-task has the closed-form solution, which enables efficient prompt learning and adaptation to new tasks in a single step. Extensive experimental studies demonstrate the promising performance of our framework in a domain adaptation benchmark dataset DomainNet. Compared with state-of-the-art methods, our method has improved accuracy by at least 15.4% and reduced the time by 68.5% on average in 5-way 1-shot tasks, and improved accuracy by 8.7% and reduced the time by 74.1% on average in 5-way 5-shot tasks. Moreover, our approach exhibits more enduring performance than the other methods, i.e., being more stable across 3600 test tasks. △ Less
+    
+    Submitted 13 June, 2025; v1 submitted 4 July, 2024; originally announced July 2024.
+    
+24.  [arXiv:2407.03955](https://arxiv.org/abs/2407.03955)  \[[pdf](https://arxiv.org/pdf/2407.03955), [ps](https://arxiv.org/ps/2407.03955), [other](https://arxiv.org/format/2407.03955)\] 
+    
+    cs.CL
+    
+    Meta\-prompting Optimized Retrieval-augmented Generation
+    
+    Authors: [João Rodrigues](https://arxiv.org/search/?searchtype=author&query=Rodrigues%2C+J), [António Branco](https://arxiv.org/search/?searchtype=author&query=Branco%2C+A)
+    
+    Abstract: Retrieval-augmented generation resorts to content retrieved from external sources in order to leverage the performance of large language models in downstream tasks. The excessive volume of retrieved content, the possible dispersion of its parts, or their out of focus range may happen nevertheless to eventually have a detrimental rather than an incremental effect. To mitigate this issue and improve… ▽ More Retrieval-augmented generation resorts to content retrieved from external sources in order to leverage the performance of large language models in downstream tasks. The excessive volume of retrieved content, the possible dispersion of its parts, or their out of focus range may happen nevertheless to eventually have a detrimental rather than an incremental effect. To mitigate this issue and improve retrieval-augmented generation, we propose a method to refine the retrieved content before it is included in the prompt by resorting to meta-prompting optimization. Put to empirical test with the demanding multi-hop question answering task from the StrategyQA dataset, the evaluation results indicate that this method outperforms a similar retrieval-augmented system but without this method by over 30%. △ Less
+    
+    Submitted 4 July, 2024; originally announced July 2024.
+    
+25.  [arXiv:2406.18197](https://arxiv.org/abs/2406.18197)  \[[pdf](https://arxiv.org/pdf/2406.18197), [other](https://arxiv.org/format/2406.18197)\] 
+    
+    cs.CV
+    
+    Human-Free Automated Prompting for Vision-Language Anomaly Detection: Prompt Optimization with Meta\-guiding Prompt Scheme
+    
+    Authors: [Pi-Wei Chen](https://arxiv.org/search/?searchtype=author&query=Chen%2C+P), [Jerry Chun-Wei Lin](https://arxiv.org/search/?searchtype=author&query=Lin%2C+J+C), [Jia Ji](https://arxiv.org/search/?searchtype=author&query=Ji%2C+J), [Feng-Hao Yeh](https://arxiv.org/search/?searchtype=author&query=Yeh%2C+F), [Zih-Ching Chen](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Z), [Chao-Chun Chen](https://arxiv.org/search/?searchtype=author&query=Chen%2C+C)
+    
+    Abstract: Pre-trained vision-language models (VLMs) are highly adaptable to various downstream tasks through few-shot learning, making prompt-based anomaly detection a promising approach. Traditional methods depend on human-crafted prompts that require prior knowledge of specific anomaly types. Our goal is to develop a human-free prompt-based anomaly detection framework that optimally learns prompts through… ▽ More Pre-trained vision-language models (VLMs) are highly adaptable to various downstream tasks through few-shot learning, making prompt-based anomaly detection a promising approach. Traditional methods depend on human-crafted prompts that require prior knowledge of specific anomaly types. Our goal is to develop a human-free prompt-based anomaly detection framework that optimally learns prompts through data-driven methods, eliminating the need for human intervention. The primary challenge in this approach is the lack of anomalous samples during the training phase. Additionally, the Vision Transformer (ViT)-based image encoder in VLMs is not ideal for pixel-wise anomaly segmentation due to a locality feature mismatch between the original image and the output feature map. To tackle the first challenge, we have developed the Object-Attention Anomaly Generation Module (OAGM) to synthesize anomaly samples for training. Furthermore, our Meta-Guiding Prompt-Tuning Scheme (MPTS) iteratively adjusts the gradient-based optimization direction of learnable prompts to avoid overfitting to the synthesized anomalies. For the second challenge, we propose Locality-Aware Attention, which ensures that each local patch feature attends only to nearby patch features, preserving the locality features corresponding to their original locations. This framework allows for the optimal prompt embeddings by searching in the continuous latent space via backpropagation, free from human semantic constraints. Additionally, the modified locality-aware attention improves the precision of pixel-wise anomaly segmentation. △ Less
+    
+    Submitted 10 September, 2024; v1 submitted 26 June, 2024; originally announced June 2024.
+    
+26.  [arXiv:2404.00851](https://arxiv.org/abs/2404.00851)  \[[pdf](https://arxiv.org/pdf/2404.00851), [other](https://arxiv.org/format/2404.00851)\] 
+    
+    cs.CV
+    
+    Prompt Learning via Meta\-Regularization
+    
+    Authors: [Jinyoung Park](https://arxiv.org/search/?searchtype=author&query=Park%2C+J), [Juyeon Ko](https://arxiv.org/search/?searchtype=author&query=Ko%2C+J), [Hyunwoo J. Kim](https://arxiv.org/search/?searchtype=author&query=Kim%2C+H+J)
+    
+    Abstract: Pre-trained vision-language models have shown impressive success on various computer vision tasks with their zero-shot generalizability. Recently, prompt learning approaches have been explored to efficiently and effectively adapt the vision-language models to a variety of downstream tasks. However, most existing prompt learning methods suffer from task overfitting since the general knowledge of th… ▽ More Pre-trained vision-language models have shown impressive success on various computer vision tasks with their zero-shot generalizability. Recently, prompt learning approaches have been explored to efficiently and effectively adapt the vision-language models to a variety of downstream tasks. However, most existing prompt learning methods suffer from task overfitting since the general knowledge of the pre-trained vision language models is forgotten while the prompts are finetuned on a small data set from a specific target task. To address this issue, we propose a Prompt Meta-Regularization (ProMetaR) to improve the generalizability of prompt learning for vision-language models. Specifically, ProMetaR meta-learns both the regularizer and the soft prompts to harness the task-specific knowledge from the downstream tasks and task-agnostic general knowledge from the vision-language models. Further, ProMetaR augments the task to generate multiple virtual tasks to alleviate the meta-overfitting. In addition, we provide the analysis to comprehend how ProMetaR improves the generalizability of prompt tuning in the perspective of the gradient alignment. Our extensive experiments demonstrate that our ProMetaR improves the generalizability of conventional prompt learning methods under base-to-base/base-to-new and domain generalization settings. The code of ProMetaR is available at https://github.com/mlvlab/ProMetaR. △ Less
+    
+    Submitted 31 March, 2024; originally announced April 2024.
+    
+    Comments: CVPR 2024
+    
+27.  [arXiv:2403.11755](https://arxiv.org/abs/2403.11755)  \[[pdf](https://arxiv.org/pdf/2403.11755), [other](https://arxiv.org/format/2403.11755)\] 
+    
+    cs.CV cs.AI cs.LG
+    
+    Meta\-Prompting for Automating Zero-shot Visual Recognition with LLMs
+    
+    Authors: [M. Jehanzeb Mirza](https://arxiv.org/search/?searchtype=author&query=Mirza%2C+M+J), [Leonid Karlinsky](https://arxiv.org/search/?searchtype=author&query=Karlinsky%2C+L), [Wei Lin](https://arxiv.org/search/?searchtype=author&query=Lin%2C+W), [Sivan Doveh](https://arxiv.org/search/?searchtype=author&query=Doveh%2C+S), [Jakub Micorek](https://arxiv.org/search/?searchtype=author&query=Micorek%2C+J), [Mateusz Kozinski](https://arxiv.org/search/?searchtype=author&query=Kozinski%2C+M), [Hilde Kuehne](https://arxiv.org/search/?searchtype=author&query=Kuehne%2C+H), [Horst Possegger](https://arxiv.org/search/?searchtype=author&query=Possegger%2C+H)
+    
+    Abstract: Prompt ensembling of Large Language Model (LLM) generated category-specific prompts has emerged as an effective method to enhance zero-shot recognition ability of Vision-Language Models (VLMs). To obtain these category-specific prompts, the present methods rely on hand-crafting the prompts to the LLMs for generating VLM prompts for the downstream tasks. However, this requires manually composing th… ▽ More Prompt ensembling of Large Language Model (LLM) generated category-specific prompts has emerged as an effective method to enhance zero-shot recognition ability of Vision-Language Models (VLMs). To obtain these category-specific prompts, the present methods rely on hand-crafting the prompts to the LLMs for generating VLM prompts for the downstream tasks. However, this requires manually composing these task-specific prompts and still, they might not cover the diverse set of visual concepts and task-specific styles associated with the categories of interest. To effectively take humans out of the loop and completely automate the prompt generation process for zero-shot recognition, we propose Meta-Prompting for Visual Recognition (MPVR). Taking as input only minimal information about the target task, in the form of its short natural language description, and a list of associated class labels, MPVR automatically produces a diverse set of category-specific prompts resulting in a strong zero-shot classifier. MPVR generalizes effectively across various popular zero-shot image recognition benchmarks belonging to widely different domains when tested with multiple LLMs and VLMs. For example, MPVR obtains a zero-shot recognition improvement over CLIP by up to 19.8% and 18.2% (5.0% and 4.5% on average over 20 datasets) leveraging GPT and Mixtral LLMs, respectively △ Less
+    
+    Submitted 7 August, 2024; v1 submitted 18 March, 2024; originally announced March 2024.
+    
+    Comments: ECCV Camera Ready. Code & Data: https://jmiemirza.github.io/Meta-Prompting/
+    
+28.  [arXiv:2403.09433](https://arxiv.org/abs/2403.09433)  \[[pdf](https://arxiv.org/pdf/2403.09433), [other](https://arxiv.org/format/2403.09433)\] 
+    
+    cs.CV
+    
+    Open-Vocabulary Object Detection with Meta Prompt Representation and Instance Contrastive Optimization
+    
+    Authors: [Zhao Wang](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Z), [Aoxue Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+A), [Fengwei Zhou](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+F), [Zhenguo Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+Z), [Qi Dou](https://arxiv.org/search/?searchtype=author&query=Dou%2C+Q)
+    
+    Abstract: Classical object detectors are incapable of detecting novel class objects that are not encountered before. Regarding this issue, Open-Vocabulary Object Detection (OVOD) is proposed, which aims to detect the objects in the candidate class list. However, current OVOD models are suffering from overfitting on the base classes, heavily relying on the large-scale extra data, and complex training process… ▽ More Classical object detectors are incapable of detecting novel class objects that are not encountered before. Regarding this issue, Open-Vocabulary Object Detection (OVOD) is proposed, which aims to detect the objects in the candidate class list. However, current OVOD models are suffering from overfitting on the base classes, heavily relying on the large-scale extra data, and complex training process. To overcome these issues, we propose a novel framework with Meta prompt and Instance Contrastive learning (MIC) schemes. Firstly, we simulate a novel-class-emerging scenario to help the prompt learner that learns class and background prompts generalize to novel classes. Secondly, we design an instance-level contrastive strategy to promote intra-class compactness and inter-class separation, which benefits generalization of the detector to novel class objects. Without using knowledge distillation, ensemble model or extra training data during detector training, our proposed MIC outperforms previous SOTA methods trained with these complex techniques on LVIS. Most importantly, MIC shows great generalization ability on novel classes, e.g., with ![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/002B.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/0034.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/002E.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/0033.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/0025.png?V=2.7.3) and ![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/002B.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/0031.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/002E.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/0039.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/0025.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/00A0.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/0041.png?V=2.7.3)![](https://static.arxiv.org/MathJax-2.7.3/fonts/HTML-CSS/TeX/png/Main/Regular/400/0050.png?V=2.7.3) improvement compared with previous SOTA on COCO and Objects365, respectively. △ Less
+    
+    Submitted 14 March, 2024; originally announced March 2024.
+    
+    Comments: BMVC 2023
+    
+29.  [arXiv:2402.18458](https://arxiv.org/abs/2402.18458)  \[[pdf](https://arxiv.org/pdf/2402.18458), [other](https://arxiv.org/format/2402.18458)\] 
+    
+    cs.CL
+    
+    Meta\-Task Prompting Elicits Embeddings from Large Language Models
+    
+    Authors: [Yibin Lei](https://arxiv.org/search/?searchtype=author&query=Lei%2C+Y), [Di Wu](https://arxiv.org/search/?searchtype=author&query=Wu%2C+D), [Tianyi Zhou](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+T), [Tao Shen](https://arxiv.org/search/?searchtype=author&query=Shen%2C+T), [Yu Cao](https://arxiv.org/search/?searchtype=author&query=Cao%2C+Y), [Chongyang Tao](https://arxiv.org/search/?searchtype=author&query=Tao%2C+C), [Andrew Yates](https://arxiv.org/search/?searchtype=author&query=Yates%2C+A)
+    
+    Abstract: We introduce a new unsupervised text embedding method, Meta-Task Prompting with Explicit One-Word Limitation (MetaEOL), for generating high-quality sentence embeddings from Large Language Models (LLMs) without the need for model fine-tuning. Leveraging meta-task prompting, MetaEOL guides LLMs to produce embeddings through a series of carefully designed prompts that address multiple representationa… ▽ More We introduce a new unsupervised text embedding method, Meta-Task Prompting with Explicit One-Word Limitation (MetaEOL), for generating high-quality sentence embeddings from Large Language Models (LLMs) without the need for model fine-tuning. Leveraging meta-task prompting, MetaEOL guides LLMs to produce embeddings through a series of carefully designed prompts that address multiple representational aspects. Our comprehensive experiments demonstrate that embeddings averaged from various meta-tasks are versatile embeddings that yield competitive performance on Semantic Textual Similarity (STS) benchmarks and excel in downstream tasks, surpassing contrastive-trained models. Our findings suggest a new scaling law, offering a versatile and resource-efficient approach for embedding generation across diverse scenarios. △ Less
+    
+    Submitted 22 July, 2024; v1 submitted 28 February, 2024; originally announced February 2024.
+    
+    Comments: ACL 2024
+    
+30.  [arXiv:2402.01440](https://arxiv.org/abs/2402.01440)  \[[pdf](https://arxiv.org/pdf/2402.01440), [other](https://arxiv.org/format/2402.01440)\] 
+    
+    cs.LG cs.AI cs.SI
+    
+    A Survey of Few-Shot Learning on Graphs: from Meta\-Learning to Pre-Training and Prompt Learning
+    
+    Authors: [Xingtong Yu](https://arxiv.org/search/?searchtype=author&query=Yu%2C+X), [Yuan Fang](https://arxiv.org/search/?searchtype=author&query=Fang%2C+Y), [Zemin Liu](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Z), [Yuxia Wu](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Y), [Zhihao Wen](https://arxiv.org/search/?searchtype=author&query=Wen%2C+Z), [Jianyuan Bo](https://arxiv.org/search/?searchtype=author&query=Bo%2C+J), [Xinming Zhang](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+X), [Steven C. H. Hoi](https://arxiv.org/search/?searchtype=author&query=Hoi%2C+S+C+H)
+    
+    Abstract: Graph representation learning, a critical step in graph-centric tasks, has seen significant advancements. Earlier techniques often operate in an end-to-end setting, which heavily rely on the availability of ample labeled data. This constraint has spurred the emergence of few-shot learning on graphs, where only a few labels are available for each task. Given the extensive literature in this field,… ▽ More Graph representation learning, a critical step in graph-centric tasks, has seen significant advancements. Earlier techniques often operate in an end-to-end setting, which heavily rely on the availability of ample labeled data. This constraint has spurred the emergence of few-shot learning on graphs, where only a few labels are available for each task. Given the extensive literature in this field, this survey endeavors to synthesize recent developments, provide comparative insights, and identify future directions. We systematically categorize existing studies based on two major taxonomies: (1) Problem taxonomy, which explores different types of data scarcity problems and their applications, and (2) Technique taxonomy, which details key strategies for addressing these data-scarce few-shot problems. The techniques can be broadly categorized into meta-learning, pre-training, and hybrid approaches, with a finer-grained classification in each category to aid readers in their method selection process. Within each category, we analyze the relationships among these methods and compare their strengths and limitations. Finally, we outline prospective directions for few-shot learning on graphs to catalyze continued innovation in this field. The website for this survey can be accessed by \\url{https://github.com/smufang/fewshotgraph}. △ Less
+    
+    Submitted 20 September, 2024; v1 submitted 2 February, 2024; originally announced February 2024.
+    
+31.  [arXiv:2401.12954](https://arxiv.org/abs/2401.12954)  \[[pdf](https://arxiv.org/pdf/2401.12954), [other](https://arxiv.org/format/2401.12954)\] 
+    
+    cs.CL cs.AI cs.HC
+    
+    Meta\-Prompting: Enhancing Language Models with Task-Agnostic Scaffolding
+    
+    Authors: [Mirac Suzgun](https://arxiv.org/search/?searchtype=author&query=Suzgun%2C+M), [Adam Tauman Kalai](https://arxiv.org/search/?searchtype=author&query=Kalai%2C+A+T)
+    
+    Abstract: We introduce meta-prompting, an effective scaffolding technique designed to enhance the functionality of language models (LMs). This approach transforms a single LM into a multi-faceted conductor, adept at managing and integrating multiple independent LM queries. By employing high-level instructions, meta-prompting guides the LM to break down complex tasks into smaller, more manageable subtasks. T… ▽ More We introduce meta-prompting, an effective scaffolding technique designed to enhance the functionality of language models (LMs). This approach transforms a single LM into a multi-faceted conductor, adept at managing and integrating multiple independent LM queries. By employing high-level instructions, meta-prompting guides the LM to break down complex tasks into smaller, more manageable subtasks. These subtasks are then handled by distinct "expert" instances of the same LM, each operating under specific, tailored instructions. Central to this process is the LM itself, in its role as the conductor, which ensures seamless communication and effective integration of the outputs from these expert models. It additionally employs its inherent critical thinking and robust verification processes to refine and authenticate the end result. This collaborative prompting approach empowers a single LM to simultaneously act as a comprehensive orchestrator and a panel of diverse experts, significantly enhancing its performance across a wide array of tasks. The zero-shot, task-agnostic nature of meta-prompting greatly simplifies user interaction by obviating the need for detailed, task-specific instructions. Furthermore, our research demonstrates the seamless integration of external tools, such as a Python interpreter, into the meta-prompting framework, thereby broadening its applicability and utility. Through rigorous experimentation with GPT-4, we establish the superiority of meta-prompting over conventional scaffolding methods: When averaged across all tasks, including the Game of 24, Checkmate-in-One, and Python Programming Puzzles, meta-prompting, augmented with a Python interpreter functionality, surpasses standard prompting by 17.1%, expert (dynamic) prompting by 17.3%, and multipersona prompting by 15.2%. △ Less
+    
+    Submitted 23 January, 2024; originally announced January 2024.
+    
+    Comments: https://github.com/suzgunmirac/meta-prompting
+    
+32.  [arXiv:2401.01577](https://arxiv.org/abs/2401.01577)  \[[pdf](https://arxiv.org/pdf/2401.01577), [other](https://arxiv.org/format/2401.01577)\] 
+    
+    cs.CV
+    
+    Test-Time Personalization with Meta Prompt for Gaze Estimation
+    
+    Authors: [Huan Liu](https://arxiv.org/search/?searchtype=author&query=Liu%2C+H), [Julia Qi](https://arxiv.org/search/?searchtype=author&query=Qi%2C+J), [Zhenhao Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+Z), [Mohammad Hassanpour](https://arxiv.org/search/?searchtype=author&query=Hassanpour%2C+M), [Yang Wang](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Y), [Konstantinos Plataniotis](https://arxiv.org/search/?searchtype=author&query=Plataniotis%2C+K), [Yuanhao Yu](https://arxiv.org/search/?searchtype=author&query=Yu%2C+Y)
+    
+    Abstract: Despite the recent remarkable achievement in gaze estimation, efficient and accurate personalization of gaze estimation without labels is a practical problem but rarely touched on in the literature. To achieve efficient personalization, we take inspiration from the recent advances in Natural Language Processing (NLP) by updating a negligible number of parameters, "prompts", at the test time. Speci… ▽ More Despite the recent remarkable achievement in gaze estimation, efficient and accurate personalization of gaze estimation without labels is a practical problem but rarely touched on in the literature. To achieve efficient personalization, we take inspiration from the recent advances in Natural Language Processing (NLP) by updating a negligible number of parameters, "prompts", at the test time. Specifically, the prompt is additionally attached without perturbing original network and can contain less than 1% of a ResNet-18's parameters. Our experiments show high efficiency of the prompt tuning approach. The proposed one can be 10 times faster in terms of adaptation speed than the methods compared. However, it is non-trivial to update the prompt for personalized gaze estimation without labels. At the test time, it is essential to ensure that the minimizing of particular unsupervised loss leads to the goals of minimizing gaze estimation error. To address this difficulty, we propose to meta-learn the prompt to ensure that its updates align with the goal. Our experiments show that the meta-learned prompt can be effectively adapted even with a simple symmetry loss. In addition, we experiment on four cross-dataset validations to show the remarkable advantages of the proposed method. Code is available at https://github.com/hmarkamcan/TPGaze. △ Less
+    
+    Submitted 12 March, 2024; v1 submitted 3 January, 2024; originally announced January 2024.
+    
+    Comments: Accepted by AAAI 2024
+    
+33.  [arXiv:2312.14733](https://arxiv.org/abs/2312.14733)  \[[pdf](https://arxiv.org/pdf/2312.14733), [other](https://arxiv.org/format/2312.14733)\] 
+    
+    cs.CV
+    
+    Harnessing Diffusion Models for Visual Perception with Meta Prompts
+    
+    Authors: [Qiang Wan](https://arxiv.org/search/?searchtype=author&query=Wan%2C+Q), [Zilong Huang](https://arxiv.org/search/?searchtype=author&query=Huang%2C+Z), [Bingyi Kang](https://arxiv.org/search/?searchtype=author&query=Kang%2C+B), [Jiashi Feng](https://arxiv.org/search/?searchtype=author&query=Feng%2C+J), [Li Zhang](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+L)
+    
+    Abstract: The issue of generative pretraining for vision models has persisted as a long-standing conundrum. At present, the text-to-image (T2I) diffusion model demonstrates remarkable proficiency in generating high-definition images matching textual inputs, a feat made possible through its pre-training on large-scale image-text pairs. This leads to a natural inquiry: can diffusion models be utilized to tack… ▽ More The issue of generative pretraining for vision models has persisted as a long-standing conundrum. At present, the text-to-image (T2I) diffusion model demonstrates remarkable proficiency in generating high-definition images matching textual inputs, a feat made possible through its pre-training on large-scale image-text pairs. This leads to a natural inquiry: can diffusion models be utilized to tackle visual perception tasks? In this paper, we propose a simple yet effective scheme to harness a diffusion model for visual perception tasks. Our key insight is to introduce learnable embeddings (meta prompts) to the pre-trained diffusion models to extract proper features for perception. The effect of meta prompts are two-fold. First, as a direct replacement of the text embeddings in the T2I models, it can activate task-relevant features during feature extraction. Second, it will be used to re-arrange the extracted features to ensures that the model focuses on the most pertinent features for the task on hand. Additionally, we design a recurrent refinement training strategy that fully leverages the property of diffusion models, thereby yielding stronger visual features. Extensive experiments across various benchmarks validate the effectiveness of our approach. Our approach achieves new performance records in depth estimation tasks on NYU depth V2 and KITTI, and in semantic segmentation task on CityScapes. Concurrently, the proposed method attains results comparable to the current state-of-the-art in semantic segmentation on ADE20K and pose estimation on COCO datasets, further exemplifying its robustness and versatility. △ Less
+    
+    Submitted 22 December, 2023; originally announced December 2023.
+    
+34.  [arXiv:2312.06562](https://arxiv.org/abs/2312.06562)  \[[pdf](https://arxiv.org/pdf/2312.06562), [ps](https://arxiv.org/ps/2312.06562), [other](https://arxiv.org/format/2312.06562)\] 
+    
+    cs.CL cs.AI cs.LG math.CT
+    
+    On Meta\-Prompting
+    
+    Authors: [Adrian de Wynter](https://arxiv.org/search/?searchtype=author&query=de+Wynter%2C+A), [Xun Wang](https://arxiv.org/search/?searchtype=author&query=Wang%2C+X), [Qilong Gu](https://arxiv.org/search/?searchtype=author&query=Gu%2C+Q), [Si-Qing Chen](https://arxiv.org/search/?searchtype=author&query=Chen%2C+S)
+    
+    Abstract: Modern large language models (LLMs) are capable of interpreting input strings as instructions, or prompts, and carry out tasks based on them. Unlike traditional learners, LLMs cannot use back-propagation to obtain feedback, and condition their output in situ in a phenomenon known as in-context learning (ICL). Many approaches to prompting and pre-training these models involve the automated generati… ▽ More Modern large language models (LLMs) are capable of interpreting input strings as instructions, or prompts, and carry out tasks based on them. Unlike traditional learners, LLMs cannot use back-propagation to obtain feedback, and condition their output in situ in a phenomenon known as in-context learning (ICL). Many approaches to prompting and pre-training these models involve the automated generation of these prompts, also known as meta-prompting, or prompting to obtain prompts. However, they do not formally describe the properties and behavior of the LLMs themselves. We propose a theoretical framework based on category theory to generalize and describe ICL and LLM behavior when interacting with users. Our framework allows us to obtain formal results around task agnosticity and equivalence of various meta-prompting approaches. Using our framework and experimental results we argue that meta-prompting is more effective than basic prompting at generating desirable outputs. △ Less
+    
+    Submitted 30 May, 2025; v1 submitted 11 December, 2023; originally announced December 2023.
+    
+35.  [arXiv:2311.11482](https://arxiv.org/abs/2311.11482)  \[[pdf](https://arxiv.org/pdf/2311.11482), [ps](https://arxiv.org/ps/2311.11482), [other](https://arxiv.org/format/2311.11482)\] 
+    
+    cs.AI cs.CL
+    
+    Meta Prompting for AI Systems
+    
+    Authors: [Yifan Zhang](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Y), [Yang Yuan](https://arxiv.org/search/?searchtype=author&query=Yuan%2C+Y), [Andrew Chi-Chih Yao](https://arxiv.org/search/?searchtype=author&query=Yao%2C+A+C)
+    
+    Abstract: We introduce Meta Prompting (MP), a framework that elevates the reasoning capabilities of large language models (LLMs) by focusing on the formal structure of a task rather than content-specific examples. We establish a theoretical foundation for this paradigm, formalizing MP as a functor that maps a category of tasks to a category of structured prompts, thereby guaranteeing that compositional prob… ▽ More We introduce Meta Prompting (MP), a framework that elevates the reasoning capabilities of large language models (LLMs) by focusing on the formal structure of a task rather than content-specific examples. We establish a theoretical foundation for this paradigm, formalizing MP as a functor that maps a category of tasks to a category of structured prompts, thereby guaranteeing that compositional problem-solving strategies can be systematically decomposed into modular prompt structures. We extend this concept to Recursive Meta Prompting (RMP), an automated process where an LLM can generate and refine its own prompts. We model this self-improvement loop formally as a monad, providing a principled framework for automated prompt engineering. Our claims are validated through extensive experiments demonstrating that a Qwen-72B base model, guided by a single, example-agnostic meta-prompt, achieves state-of-the-art results on MATH, GSM8K, and Game of 24. These results are achieved with substantial token efficiency gains over traditional few-shot methods. Project Page: https://github.com/meta-prompting/meta-prompting. △ Less
+    
+    Submitted 24 July, 2025; v1 submitted 19 November, 2023; originally announced November 2023.
+    
+    Comments: Project Page: https://github.com/meta-prompting/meta-prompting
+    
+36.  [arXiv:2309.09276](https://arxiv.org/abs/2309.09276)  \[[pdf](https://arxiv.org/pdf/2309.09276), [other](https://arxiv.org/format/2309.09276)\] 
+    
+    cs.CV cs.LG
+    
+    MVP: Meta Visual Prompt Tuning for Few-Shot Remote Sensing Image Scene Classification
+    
+    Authors: [Junjie Zhu](https://arxiv.org/search/?searchtype=author&query=Zhu%2C+J), [Yiying Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+Y), [Chunping Qiu](https://arxiv.org/search/?searchtype=author&query=Qiu%2C+C), [Ke Yang](https://arxiv.org/search/?searchtype=author&query=Yang%2C+K), [Naiyang Guan](https://arxiv.org/search/?searchtype=author&query=Guan%2C+N), [Xiaodong Yi](https://arxiv.org/search/?searchtype=author&query=Yi%2C+X)
+    
+    Abstract: Vision Transformer (ViT) models have recently emerged as powerful and versatile models for various visual tasks. Recently, a work called PMF has achieved promising results in few-shot image classification by utilizing pre-trained vision transformer models. However, PMF employs full fine-tuning for learning the downstream tasks, leading to significant overfitting and storage issues, especially in t… ▽ More Vision Transformer (ViT) models have recently emerged as powerful and versatile models for various visual tasks. Recently, a work called PMF has achieved promising results in few-shot image classification by utilizing pre-trained vision transformer models. However, PMF employs full fine-tuning for learning the downstream tasks, leading to significant overfitting and storage issues, especially in the remote sensing domain. In order to tackle these issues, we turn to the recently proposed parameter-efficient tuning methods, such as VPT, which updates only the newly added prompt parameters while keeping the pre-trained backbone frozen. Inspired by VPT, we propose the Meta Visual Prompt Tuning (MVP) method. Specifically, we integrate the VPT method into the meta-learning framework and tailor it to the remote sensing domain, resulting in an efficient framework for Few-Shot Remote Sensing Scene Classification (FS-RSSC). Furthermore, we introduce a novel data augmentation strategy based on patch embedding recombination to enhance the representation and diversity of scenes for classification purposes. Experiment results on the FS-RSSC benchmark demonstrate the superior performance of the proposed MVP over existing methods in various settings, such as various-way-various-shot, various-way-one-shot, and cross-domain adaptation. △ Less
+    
+    Submitted 17 September, 2023; originally announced September 2023.
+    
+    Comments: SUBMIT TO IEEE TRANSACTIONS
+    
+37.  [arXiv:2307.05082](https://arxiv.org/abs/2307.05082)  \[[pdf](https://arxiv.org/pdf/2307.05082)\] 
+    
+    cs.AI cs.CL cs.HC
+    
+    doi [10.47839/ijc.22.2.3086](https://doi.org/10.47839/ijc.22.2.3086)
+    
+    OntoChatGPT Information System: Ontology-Driven Structured Prompts for ChatGPT Meta\-Learning
+    
+    Authors: [Oleksandr Palagin](https://arxiv.org/search/?searchtype=author&query=Palagin%2C+O), [Vladislav Kaverinskiy](https://arxiv.org/search/?searchtype=author&query=Kaverinskiy%2C+V), [Anna Litvin](https://arxiv.org/search/?searchtype=author&query=Litvin%2C+A), [Kyrylo Malakhov](https://arxiv.org/search/?searchtype=author&query=Malakhov%2C+K)
+    
+    Abstract: This research presents a comprehensive methodology for utilizing an ontology-driven structured prompts system in interplay with ChatGPT, a widely used large language model (LLM). The study develops formal models, both information and functional, and establishes the methodological foundations for integrating ontology-driven prompts with ChatGPT's meta-learning capabilities. The resulting productive… ▽ More This research presents a comprehensive methodology for utilizing an ontology-driven structured prompts system in interplay with ChatGPT, a widely used large language model (LLM). The study develops formal models, both information and functional, and establishes the methodological foundations for integrating ontology-driven prompts with ChatGPT's meta-learning capabilities. The resulting productive triad comprises the methodological foundations, advanced information technology, and the OntoChatGPT system, which collectively enhance the effectiveness and performance of chatbot systems. The implementation of this technology is demonstrated using the Ukrainian language within the domain of rehabilitation. By applying the proposed methodology, the OntoChatGPT system effectively extracts entities from contexts, classifies them, and generates relevant responses. The study highlights the versatility of the methodology, emphasizing its applicability not only to ChatGPT but also to other chatbot systems based on LLMs, such as Google's Bard utilizing the PaLM 2 LLM. The underlying principles of meta-learning, structured prompts, and ontology-driven information retrieval form the core of the proposed methodology, enabling their adaptation and utilization in various LLM-based systems. This versatile approach opens up new possibilities for NLP and dialogue systems, empowering developers to enhance the performance and functionality of chatbot systems across different domains and languages. △ Less
+    
+    Submitted 11 July, 2023; originally announced July 2023.
+    
+    Comments: 14 pages, 1 figure. Published. International Journal of Computing, 22(2), 170-183. https://doi.org/10.47839/ijc.22.2.3086
+    
+    MSC Class: 68T30; 68T50; 68T42 ACM Class: H.4.2; H.1.0; I.2.4; I.2.1; I.2.7; E.1
+    
+    Journal ref: International Journal of Computing (2023), 22(2), 170-183
+    
+38.  [arXiv:2306.00618](https://arxiv.org/abs/2306.00618)  \[[pdf](https://arxiv.org/pdf/2306.00618), [other](https://arxiv.org/format/2306.00618)\] 
+    
+    cs.CL cs.AI cs.LG
+    
+    Effective Structured Prompting by Meta\-Learning and Representative Verbalizer
+    
+    Authors: [Weisen Jiang](https://arxiv.org/search/?searchtype=author&query=Jiang%2C+W), [Yu Zhang](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Y), [James T. Kwok](https://arxiv.org/search/?searchtype=author&query=Kwok%2C+J+T)
+    
+    Abstract: Prompt tuning for pre-trained masked language models (MLM) has shown promising performance in natural language processing tasks with few labeled examples. It tunes a prompt for the downstream task, and a verbalizer is used to bridge the predicted token and label prediction. Due to the limited training data, prompt initialization is crucial for prompt tuning. Recently, MetaPrompting (Hou et al., 20… ▽ More Prompt tuning for pre-trained masked language models (MLM) has shown promising performance in natural language processing tasks with few labeled examples. It tunes a prompt for the downstream task, and a verbalizer is used to bridge the predicted token and label prediction. Due to the limited training data, prompt initialization is crucial for prompt tuning. Recently, MetaPrompting (Hou et al., 2022) uses meta-learning to learn a shared initialization for all task-specific prompts. However, a single initialization is insufficient to obtain good prompts for all tasks and samples when the tasks are complex. Moreover, MetaPrompting requires tuning the whole MLM, causing a heavy burden on computation and memory as the MLM is usually large. To address these issues, we use a prompt pool to extract more task knowledge and construct instance-dependent prompts via attention. We further propose a novel soft verbalizer (RepVerb) which constructs label embedding from feature embeddings directly. Combining meta-learning the prompt pool and RepVerb, we propose MetaPrompter for effective structured prompting. MetaPrompter is parameter-efficient as only the pool is required to be tuned. Experimental results demonstrate that MetaPrompter performs better than the recent state-of-the-arts and RepVerb outperforms existing soft verbalizers. △ Less
+    
+    Submitted 21 March, 2024; v1 submitted 1 June, 2023; originally announced June 2023.
+    
+    Comments: Accepted at ICML 2023
+    
+39.  [arXiv:2305.18444](https://arxiv.org/abs/2305.18444)  \[[pdf](https://arxiv.org/pdf/2305.18444), [other](https://arxiv.org/format/2305.18444)\] 
+    
+    cs.LG cs.AI
+    
+    Continual Task Allocation in Meta\-Policy Network via Sparse Prompting
+    
+    Authors: [Yijun Yang](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Y), [Tianyi Zhou](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+T), [Jing Jiang](https://arxiv.org/search/?searchtype=author&query=Jiang%2C+J), [Guodong Long](https://arxiv.org/search/?searchtype=author&query=Long%2C+G), [Yuhui Shi](https://arxiv.org/search/?searchtype=author&query=Shi%2C+Y)
+    
+    Abstract: How to train a generalizable meta-policy by continually learning a sequence of tasks? It is a natural human skill yet challenging to achieve by current reinforcement learning: the agent is expected to quickly adapt to new tasks (plasticity) meanwhile retaining the common knowledge from previous tasks (stability). We address it by "Continual Task Allocation via Sparse Prompting (CoTASP)", which lea… ▽ More How to train a generalizable meta-policy by continually learning a sequence of tasks? It is a natural human skill yet challenging to achieve by current reinforcement learning: the agent is expected to quickly adapt to new tasks (plasticity) meanwhile retaining the common knowledge from previous tasks (stability). We address it by "Continual Task Allocation via Sparse Prompting (CoTASP)", which learns over-complete dictionaries to produce sparse masks as prompts extracting a sub-network for each task from a meta-policy network. CoTASP trains a policy for each task by optimizing the prompts and the sub-network weights alternatively. The dictionary is then updated to align the optimized prompts with tasks' embedding, thereby capturing tasks' semantic correlations. Hence, relevant tasks share more neurons in the meta-policy network due to similar prompts while cross-task interference causing forgetting is effectively restrained. Given a meta-policy and dictionaries trained on previous tasks, new task adaptation reduces to highly efficient sparse prompting and sub-network finetuning. In experiments, CoTASP achieves a promising plasticity-stability trade-off without storing or replaying any past tasks' experiences. It outperforms existing continual and multi-task RL methods on all seen tasks, forgetting reduction, and generalization to unseen tasks. △ Less
+    
+    Submitted 3 June, 2023; v1 submitted 28 May, 2023; originally announced May 2023.
+    
+    Comments: Accepted by ICML 2023
+    
+40.  [arXiv:2305.17373](https://arxiv.org/abs/2305.17373)  \[[pdf](https://arxiv.org/pdf/2305.17373), [other](https://arxiv.org/format/2305.17373)\] 
+    
+    cs.CL cs.AI
+    
+    Zero- and Few-Shot Event Detection via Prompt\-Based Meta Learning
+    
+    Authors: [Zhenrui Yue](https://arxiv.org/search/?searchtype=author&query=Yue%2C+Z), [Huimin Zeng](https://arxiv.org/search/?searchtype=author&query=Zeng%2C+H), [Mengfei Lan](https://arxiv.org/search/?searchtype=author&query=Lan%2C+M), [Heng Ji](https://arxiv.org/search/?searchtype=author&query=Ji%2C+H), [Dong Wang](https://arxiv.org/search/?searchtype=author&query=Wang%2C+D)
+    
+    Abstract: With emerging online topics as a source for numerous new events, detecting unseen / rare event types presents an elusive challenge for existing event detection methods, where only limited data access is provided for training. To address the data scarcity problem in event detection, we propose MetaEvent, a meta learning-based framework for zero- and few-shot event detection. Specifically, we sample… ▽ More With emerging online topics as a source for numerous new events, detecting unseen / rare event types presents an elusive challenge for existing event detection methods, where only limited data access is provided for training. To address the data scarcity problem in event detection, we propose MetaEvent, a meta learning-based framework for zero- and few-shot event detection. Specifically, we sample training tasks from existing event types and perform meta training to search for optimal parameters that quickly adapt to unseen tasks. In our framework, we propose to use the cloze-based prompt and a trigger-aware soft verbalizer to efficiently project output to unseen event types. Moreover, we design a contrastive meta objective based on maximum mean discrepancy (MMD) to learn class-separating features. As such, the proposed MetaEvent can perform zero-shot event detection by mapping features to event types without any prior knowledge. In our experiments, we demonstrate the effectiveness of MetaEvent in both zero-shot and few-shot scenarios, where the proposed method achieves state-of-the-art performance in extensive experiments on benchmark datasets FewEvent and MAVEN. △ Less
+    
+    Submitted 27 May, 2023; originally announced May 2023.
+    
+    Comments: Accepted to ACL 2023
+    
+41.  [arXiv:2303.12314](https://arxiv.org/abs/2303.12314)  \[[pdf](https://arxiv.org/pdf/2303.12314), [other](https://arxiv.org/format/2303.12314)\] 
+    
+    cs.CL cs.LG
+    
+    Self-supervised Meta\-Prompt Learning with Meta\-Gradient Regularization for Few-shot Generalization
+    
+    Authors: [Kaihang Pan](https://arxiv.org/search/?searchtype=author&query=Pan%2C+K), [Juncheng Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+J), [Hongye Song](https://arxiv.org/search/?searchtype=author&query=Song%2C+H), [Jun Lin](https://arxiv.org/search/?searchtype=author&query=Lin%2C+J), [Xiaozhong Liu](https://arxiv.org/search/?searchtype=author&query=Liu%2C+X), [Siliang Tang](https://arxiv.org/search/?searchtype=author&query=Tang%2C+S)
+    
+    Abstract: Prompt tuning is a parameter-efficient method, which learns soft prompts and conditions frozen language models to perform specific downstream tasks. Though effective, prompt tuning under few-shot settings on the one hand heavily relies on a good initialization of soft prompts. On the other hand, it can easily overfit to few-shot training samples, thereby undermining generalizability. Existing work… ▽ More Prompt tuning is a parameter-efficient method, which learns soft prompts and conditions frozen language models to perform specific downstream tasks. Though effective, prompt tuning under few-shot settings on the one hand heavily relies on a good initialization of soft prompts. On the other hand, it can easily overfit to few-shot training samples, thereby undermining generalizability. Existing works leverage pre-training or supervised meta-learning to initialize soft prompts but they fail to data-efficiently generalize to unseen downstream tasks. To address the above problems, this paper proposes a novel Self-sUpervised meta-Prompt learning framework with MEta-gradient Regularization for few-shot generalization (SUPMER). SUPMER leverages self-supervised meta-learning with a diverse set of well-designed meta-training tasks to learn a universal prompt initialization for efficient adaptation using only unlabeled data. Additionally, it jointly meta-learns a gradient regularization function to transform raw gradients into a domain-generalizable direction, thus alleviating the problem of overfitting. Extensive experiments show that SUPMER achieves better performance for different few-shot downstream tasks, and also exhibits a stronger domain generalization ability. The code for SUPMER will be available at https://github.com/beepkh/SUPMER. △ Less
+    
+    Submitted 23 October, 2023; v1 submitted 22 March, 2023; originally announced March 2023.
+    
+    Comments: Accepted by EMNLP 2023 (Findings)
+    
+42.  [arXiv:2303.08138](https://arxiv.org/abs/2303.08138)  \[[pdf](https://arxiv.org/pdf/2303.08138), [other](https://arxiv.org/format/2303.08138)\] 
+    
+    cs.CV
+    
+    Diversity-Aware Meta Visual Prompting
+    
+    Authors: [Qidong Huang](https://arxiv.org/search/?searchtype=author&query=Huang%2C+Q), [Xiaoyi Dong](https://arxiv.org/search/?searchtype=author&query=Dong%2C+X), [Dongdong Chen](https://arxiv.org/search/?searchtype=author&query=Chen%2C+D), [Weiming Zhang](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+W), [Feifei Wang](https://arxiv.org/search/?searchtype=author&query=Wang%2C+F), [Gang Hua](https://arxiv.org/search/?searchtype=author&query=Hua%2C+G), [Nenghai Yu](https://arxiv.org/search/?searchtype=author&query=Yu%2C+N)
+    
+    Abstract: We present Diversity-Aware Meta Visual Prompting~(DAM-VP), an efficient and effective prompting method for transferring pre-trained models to downstream tasks with frozen backbone. A challenging issue in visual prompting is that image datasets sometimes have a large data diversity whereas a per-dataset generic prompt can hardly handle the complex distribution shift toward the original pretraining… ▽ More We present Diversity-Aware Meta Visual Prompting~(DAM-VP), an efficient and effective prompting method for transferring pre-trained models to downstream tasks with frozen backbone. A challenging issue in visual prompting is that image datasets sometimes have a large data diversity whereas a per-dataset generic prompt can hardly handle the complex distribution shift toward the original pretraining data distribution properly. To address this issue, we propose a dataset Diversity-Aware prompting strategy whose initialization is realized by a Meta-prompt. Specifically, we cluster the downstream dataset into small homogeneity subsets in a diversity-adaptive way, with each subset has its own prompt optimized separately. Such a divide-and-conquer design reduces the optimization difficulty greatly and significantly boosts the prompting performance. Furthermore, all the prompts are initialized with a meta-prompt, which is learned across several datasets. It is a bootstrapped paradigm, with the key observation that the prompting knowledge learned from previous datasets could help the prompt to converge faster and perform better on a new dataset. During inference, we dynamically select a proper prompt for each input, based on the feature distance between the input and each subset. Through extensive experiments, our DAM-VP demonstrates superior efficiency and effectiveness, clearly surpassing previous prompting methods in a series of downstream datasets for different pretraining models. Our code is available at: \\url{https://github.com/shikiw/DAM-VP}. △ Less
+    
+    Submitted 14 March, 2023; originally announced March 2023.
+    
+    Comments: CVPR2023, code is available at https://github.com/shikiw/DAM-VP
+    
+43.  [arXiv:2303.06571](https://arxiv.org/abs/2303.06571)  \[[pdf](https://arxiv.org/pdf/2303.06571), [other](https://arxiv.org/format/2303.06571)\] 
+    
+    cs.CV
+    
+    Gradient-Regulated Meta\-Prompt Learning for Generalizable Vision-Language Models
+    
+    Authors: [Juncheng Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+J), [Minghe Gao](https://arxiv.org/search/?searchtype=author&query=Gao%2C+M), [Longhui Wei](https://arxiv.org/search/?searchtype=author&query=Wei%2C+L), [Siliang Tang](https://arxiv.org/search/?searchtype=author&query=Tang%2C+S), [Wenqiao Zhang](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+W), [Mengze Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+M), [Wei Ji](https://arxiv.org/search/?searchtype=author&query=Ji%2C+W), [Qi Tian](https://arxiv.org/search/?searchtype=author&query=Tian%2C+Q), [Tat-Seng Chua](https://arxiv.org/search/?searchtype=author&query=Chua%2C+T), [Yueting Zhuang](https://arxiv.org/search/?searchtype=author&query=Zhuang%2C+Y)
+    
+    Abstract: Prompt tuning, a recently emerging paradigm, enables the powerful vision-language pre-training models to adapt to downstream tasks in a parameter -- and data -- efficient way, by learning the \`\`soft prompts'' to condition frozen pre-training models. Though effective, it is particularly problematic in the few-shot scenario, where prompt tuning performance is sensitive to the initialization and requ… ▽ More Prompt tuning, a recently emerging paradigm, enables the powerful vision-language pre-training models to adapt to downstream tasks in a parameter -- and data -- efficient way, by learning the \`\`soft prompts'' to condition frozen pre-training models. Though effective, it is particularly problematic in the few-shot scenario, where prompt tuning performance is sensitive to the initialization and requires a time-consuming process to find a good initialization, thus restricting the fast adaptation ability of the pre-training models. In addition, prompt tuning could undermine the generalizability of the pre-training models, because the learnable prompt tokens are easy to overfit to the limited training samples. To address these issues, we introduce a novel Gradient-RegulAted Meta-prompt learning (GRAM) framework that jointly meta-learns an efficient soft prompt initialization for better adaptation and a lightweight gradient regulating function for strong cross-domain generalizability in a meta-learning paradigm using only the unlabeled image-text pre-training data. Rather than designing a specific prompt tuning method, our GRAM can be easily incorporated into various prompt tuning methods in a model-agnostic way, and comprehensive experiments show that GRAM brings about consistent improvement for them in several settings (i.e., few-shot learning, cross-domain generalization, cross-dataset generalization, etc.) over 11 datasets. Further, experiments show that GRAM enables the orthogonal methods of textual and visual prompt tuning to work in a mutually-enhanced way, offering better generalizability beyond the uni-modal prompt tuning methods. △ Less
+    
+    Submitted 17 August, 2023; v1 submitted 12 March, 2023; originally announced March 2023.
+    
+    Comments: Accepted by ICCV 2023
+    
+44.  [arXiv:2302.08143](https://arxiv.org/abs/2302.08143)  \[[pdf](https://arxiv.org/pdf/2302.08143), [other](https://arxiv.org/format/2302.08143)\] 
+    
+    cs.CL cs.AI
+    
+    Learning to Initialize: Can Meta Learning Improve Cross-task Generalization in Prompt Tuning?
+    
+    Authors: [Chengwei Qin](https://arxiv.org/search/?searchtype=author&query=Qin%2C+C), [Qian Li](https://arxiv.org/search/?searchtype=author&query=Li%2C+Q), [Ruochen Zhao](https://arxiv.org/search/?searchtype=author&query=Zhao%2C+R), [Shafiq Joty](https://arxiv.org/search/?searchtype=author&query=Joty%2C+S)
+    
+    Abstract: Prompt tuning (PT) which only tunes the embeddings of an additional sequence of tokens per task, keeping the pre-trained language model (PLM) frozen, has shown remarkable performance in few-shot learning. Despite this, PT has been shown to rely heavily on good initialization of the prompt embeddings. In this work, we study meta prompt tuning (MPT) to systematically explore how meta-learning can he… ▽ More Prompt tuning (PT) which only tunes the embeddings of an additional sequence of tokens per task, keeping the pre-trained language model (PLM) frozen, has shown remarkable performance in few-shot learning. Despite this, PT has been shown to rely heavily on good initialization of the prompt embeddings. In this work, we study meta prompt tuning (MPT) to systematically explore how meta-learning can help improve (if it can) cross-task generalization in PT through learning to initialize the prompt embeddings from other relevant tasks. We empirically analyze a representative set of meta learning algorithms in a wide range of adaptation settings with different source/target task configurations on a large set of few-shot tasks. With extensive experiments and analysis, we demonstrate the effectiveness of MPT. We find the improvement to be significant particularly on classification tasks. For other kinds of tasks such as question answering, we observe that while MPT can outperform PT in most cases, it does not always outperform multi-task learning. We further provide an in-depth analysis from the perspective of task similarity. △ Less
+    
+    Submitted 19 November, 2023; v1 submitted 16 February, 2023; originally announced February 2023.
+    
+    Comments: ACL2023
+    
+45.  [arXiv:2205.12471](https://arxiv.org/abs/2205.12471)  \[[pdf](https://arxiv.org/pdf/2205.12471), [other](https://arxiv.org/format/2205.12471)\] 
+    
+    cs.CL
+    
+    Learning a Better Initialization for Soft Prompts via Meta\-Learning
+    
+    Authors: [Yukun Huang](https://arxiv.org/search/?searchtype=author&query=Huang%2C+Y), [Kun Qian](https://arxiv.org/search/?searchtype=author&query=Qian%2C+K), [Zhou Yu](https://arxiv.org/search/?searchtype=author&query=Yu%2C+Z)
+    
+    Abstract: Prompt tuning (PT) is an effective approach to adapting pre-trained language models to downstream tasks. Without a good initialization, prompt tuning doesn't perform well under few-shot settings. So pre-trained prompt tuning (PPT) is proposed to initialize prompts by leveraging pre-training data. We propose MetaPT (Meta-learned Prompt Tuning) to further improve PPT's initialization by considering… ▽ More Prompt tuning (PT) is an effective approach to adapting pre-trained language models to downstream tasks. Without a good initialization, prompt tuning doesn't perform well under few-shot settings. So pre-trained prompt tuning (PPT) is proposed to initialize prompts by leveraging pre-training data. We propose MetaPT (Meta-learned Prompt Tuning) to further improve PPT's initialization by considering latent structure within the pre-training data. Specifically, we introduce the structure by first clustering pre-training data into different auxiliary tasks with unsupervised methods. Then we use these tasks to pre-train prompts with a meta-learning algorithm. Such a process can make prompts learn a better initialization by discovering commonalities among these auxiliary tasks. We evaluate our method on seven downstream tasks. Our MetaPT achieves better and more stable performance than the state-of-the-art method. △ Less
+    
+    Submitted 24 May, 2022; originally announced May 2022.
+    
+46.  [arXiv:2204.07841](https://arxiv.org/abs/2204.07841)  \[[pdf](https://arxiv.org/pdf/2204.07841), [other](https://arxiv.org/format/2204.07841)\] 
+    
+    cs.CV cs.AI cs.MM
+    
+    Multi-Modal Few-Shot Object Detection with Meta\-Learning-Based Cross-Modal Prompting
+    
+    Authors: [Guangxing Han](https://arxiv.org/search/?searchtype=author&query=Han%2C+G), [Long Chen](https://arxiv.org/search/?searchtype=author&query=Chen%2C+L), [Jiawei Ma](https://arxiv.org/search/?searchtype=author&query=Ma%2C+J), [Shiyuan Huang](https://arxiv.org/search/?searchtype=author&query=Huang%2C+S), [Rama Chellappa](https://arxiv.org/search/?searchtype=author&query=Chellappa%2C+R), [Shih-Fu Chang](https://arxiv.org/search/?searchtype=author&query=Chang%2C+S)
+    
+    Abstract: We study multi-modal few-shot object detection (FSOD) in this paper, using both few-shot visual examples and class semantic information for detection, which are complementary to each other by definition. Most of the previous works on multi-modal FSOD are fine-tuning-based which are inefficient for online applications. Moreover, these methods usually require expertise like class names to extract cl… ▽ More We study multi-modal few-shot object detection (FSOD) in this paper, using both few-shot visual examples and class semantic information for detection, which are complementary to each other by definition. Most of the previous works on multi-modal FSOD are fine-tuning-based which are inefficient for online applications. Moreover, these methods usually require expertise like class names to extract class semantic embedding, which are hard to get for rare classes. Our approach is motivated by the high-level conceptual similarity of (metric-based) meta-learning and prompt-based learning to learn generalizable few-shot and zero-shot object detection models respectively without fine-tuning. Specifically, we combine the few-shot visual classifier and text classifier learned via meta-learning and prompt-based learning respectively to build the multi-modal classifier and detection models. In addition, to fully exploit the pre-trained language models, we propose meta-learning-based cross-modal prompting to generate soft prompts for novel classes present in few-shot visual examples, which are then used to learn the text classifier. Knowledge distillation is introduced to learn the soft prompt generator without using human prior knowledge of class names, which may not be available for rare classes. Our insight is that the few-shot support images naturally include related context information and semantics of the class. We comprehensively evaluate the proposed multi-modal FSOD models on multiple few-shot object detection benchmarks, achieving promising results. △ Less
+    
+    Submitted 27 March, 2023; v1 submitted 16 April, 2022; originally announced April 2022.
+    
+    Comments: 17 pages
+    
+47.  [arXiv:2104.04670](https://arxiv.org/abs/2104.04670)  \[[pdf](https://arxiv.org/pdf/2104.04670), [other](https://arxiv.org/format/2104.04670)\] 
+    
+    cs.CL cs.AI
+    
+    Adapting Language Models for Zero-shot Learning by Meta\-tuning on Dataset and Prompt Collections
+    
+    Authors: [Ruiqi Zhong](https://arxiv.org/search/?searchtype=author&query=Zhong%2C+R), [Kristy Lee](https://arxiv.org/search/?searchtype=author&query=Lee%2C+K), [Zheng Zhang](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Z), [Dan Klein](https://arxiv.org/search/?searchtype=author&query=Klein%2C+D)
+    
+    Abstract: Large pre-trained language models (LMs) such as GPT-3 have acquired a surprising ability to perform zero-shot learning. For example, to classify sentiment without any training examples, we can "prompt" the LM with the review and the label description "Does the user like this movie?", and ask whether the next word is "yes" or "no". However, the next word prediction training objective is still misal… ▽ More Large pre-trained language models (LMs) such as GPT-3 have acquired a surprising ability to perform zero-shot learning. For example, to classify sentiment without any training examples, we can "prompt" the LM with the review and the label description "Does the user like this movie?", and ask whether the next word is "yes" or "no". However, the next word prediction training objective is still misaligned with the target zero-shot learning objective. To address this weakness, we propose meta-tuning, which directly optimizes the zero-shot learning objective by fine-tuning pre-trained language models on a collection of datasets. We focus on classification tasks, and construct the meta-dataset by aggregating 43 existing datasets and annotating 441 label descriptions in a question-answering (QA) format. When evaluated on unseen tasks, meta-tuned models outperform a same-sized QA model and the previous SOTA zero-shot learning system based on natural language inference. Additionally, increasing parameter count from 220M to 770M improves AUC-ROC scores by 6.3%, and we forecast that even larger models would perform better. Therefore, measuring zero-shot learning performance on language models out-of-the-box might underestimate their true potential, and community-wide efforts on aggregating datasets and unifying their formats can help build models that answer prompts better. △ Less
+    
+    Submitted 8 September, 2021; v1 submitted 9 April, 2021; originally announced April 2021.
+    
+    Comments: EMNLP 2021, Findings
+
+[Search v0.5.6 released 2020-02-24](https://github.com/arXiv/arxiv-search/releases)  
+
+-   [About](https://info.arxiv.org/about)
+-   [Help](https://info.arxiv.org/help)
+
+-   [Contact](https://info.arxiv.org/help/contact.html)
+-   [Subscribe](https://info.arxiv.org/help/subscribe)
+
+-   [Copyright](https://info.arxiv.org/help/license/index.html)
+-   [Privacy Policy](https://info.arxiv.org/help/policies/privacy_policy.html)
+
+-   [Web Accessibility Assistance](https://info.arxiv.org/help/web_accessibility.html)
+-   [arXiv Operational Status](https://status.arxiv.org)  
+    Get status notifications via [email](https://subscribe.sorryapp.com/24846f03/email/new) or [slack](https://subscribe.sorryapp.com/24846f03/slack/new)

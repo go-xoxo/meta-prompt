@@ -1,0 +1,13 @@
+{
+  "id": "minimal_stream",
+  "version": "1.0.0",
+  "schema_version": "Meta-Prompt-Schema 1",
+  "encoding": "UTF-8",
+  "purpose": "Minimales Beispiel für stream-UNION mit nl als Default.",
+  "stream": [
+    {"id": "user", "type": "TEXT", "language": "nl", "content": "Erzeuge einen kurzen Prompt zu [[Thema]]."}
+  ],
+  "prompt": "Forme aus dem Stream einen Prompt.",
+  "output": {"format": "text", "encoding": "UTF-8", "language": "nl"}
+}
+

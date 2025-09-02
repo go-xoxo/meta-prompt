@@ -1,0 +1,102 @@
+h1(#name). David Fritsch
+
+!https://i.imgur.com/obulco1.png(Foto)! 📍 München, Deutschland ✉️ fritsch.david&#64;gmail.com 📞 &#43;49 1515 1732557 "LinkedIn":https://linkedin.com/david_fritsch &#124; "GitHub":https://github.com/go-xoxo &#124; "Twitter":https://x.com/whatifxxx
+
+<hr />
+
+h2(#kurzprofil). 🚀 Kurzprofil
+
+Business Analyst &amp; BI&#45;Spezialist mit 10&#43; Jahren Erfahrung bei Telefónica Deutschland in den Bereichen Reporting, Controlling und Datenanalyse. Praxisstark in der Automatisierung von Reportingsystemen, Betreuung von BI&#45;Plattformen und als Schnittstelle zwischen Business und IT.
+
+<hr />
+
+h2(#berufserfahrung). 💼 Berufserfahrung
+
+h3(#telefonica). *Telefónica Deutschland*
+
+2011  -  2021 &#124; München _Financial Analyst / Revenue Assurance Analyst_
+
+* Sicherstellung und Weiterentwicklung von Reporting&#45;Funktionalitäten (DBMS, Oracle Essbase, SAP BI, Excel)
+* Betreuung und Dokumentation von Berichtssystemen, Durchführung von Tests
+* Prozessoptimierung, Planung und Betreuung von Monatsabschlüssen
+* Mitarbeit und Weiterentwicklung im Bereich Oracle Essbase, SAP BI, Zusammenarbeit mit IT &amp; Controlling
+* Beratung und Unterstützung der Fachbereiche, Anwenderschulung
+* Durchführung von Datenanalysen und Ad&#45;hoc&#45;Auswertungen
+* Entwicklung von Reports und Standardberichten
+
+*Leistungsbeurteilung:* Überdurchschnittliches Engagement, sehr sorgfältig, stets zur vollen Zufriedenheit, sehr gutes Team&#45; und Schnittstellenverhalten. Eigenverantwortliche, präzise Arbeitsweise, Effizienz und Zuverlässigkeit werden besonders hervorgehoben.
+
+h3(#worldofstaff). *world of staff (Telefónica Kundenprojekt)*
+
+2010  -  2011 &#124; München _Corporate Reporting &amp; Planning Systems Specialist_
+
+* Unterstützung zentrales Konzernreporting und Monatsabschlüsse
+* Entwicklung &amp; Anpassung von Berichten in Excel/PowerPoint, SAP&#45;Umstellung
+* Ad&#45;hoc&#45;Analysen, Systempflege
+* Sehr gute Leistungen, umfassende Fachkenntnisse, geschätzter Kollege
+
+<hr />
+
+h2(#ausbildung). 🎓 Ausbildung
+
+h3(#diplom). *Diplom&#45;Betriebswirt (FH), Internationale Betriebswirtschaft*
+
+Munich Business School &#124; Abschlussnote: 2,2 (&quot;gut&quot;) &#124; 2009
+
+* Diplomarbeit: Konfliktmanagement für Führungskräfte (Note 2,8)
+* Auslandssemester &amp; Praktika erfolgreich absolviert
+
+h3(#abitur). *Abitur*
+
+Luitpold&#45;Gymnasium München &#124; 1999
+
+* Englisch &amp; Französisch als Fremdsprachen
+
+<hr />
+
+h2(#weiterbildung). 📑 Weiterbildung &amp; Zertifikate
+
+h3(#datascience). *Data Science &amp; KI Intensivkurs (Vollzeit)*
+
+Constructor Academy, München &#124; Mai  -  August 2025 Zertifikat über die erfolgreiche Absolvierung eines praxisnahen Vollzeit&#45;Intensivkurses zu Data Science &amp; Künstlicher Intelligenz (Siehe Zeugnis)
+
+h3(#oracle). *Oracle SQL &amp; PL/SQL Zertifikat*
+
+MunIQSoft &#124; Juni 2012 Komplexe SQL&#45;Statements, Datenmanipulation, Stored Procedures, Trigger
+
+<hr />
+
+h2(#fachkenntnisse). 🛠️ Fachkenntnisse &amp; Tools
+
+* *BI &amp; Analytics:* Power BI, Tableau, Excel, SAP BW/SAP BI, Oracle Essbase, SQL
+* *Programmiersprachen:* Python, PL/SQL
+* Datenmanagement, Reporting&#45;Automatisierung
+* Prozessoptimierung &amp; Schnittstellenkommunikation
+
+<hr />
+
+h2(#softskills). 🤝 Soft Skills
+
+💬 Kommunikativ &#124; 📊 Analytisch &#124; 🔎 Lösungsorientiert &#124; 🤝 Teamplayer &#124; 🕹️ Eigeninitiativ
+
+<hr />
+
+h2(#sprachen). 🌐 Sprachen
+
+*Deutsch:* Muttersprache *Englisch:* Sehr gut in Wort und Schrift *Französisch:* Grundkenntnisse
+
+<hr />
+
+h2(#interessen). 🏓 Interessen (optional)
+
+Künstliche Intelligenz &amp; Automatisierung &#124; Reisen &amp; Sprachen &#124; Tech&#45;Community &amp; Hackathons
+
+<hr />
+
+h2(#aspirierter-job). 👉 Aspirierter Job
+
+Business Analyst (w/m/d) im Bankwesen (z. B. Robert Half, München)
+
+<hr />
+
+Zeugnisse und Zertifikate: werden auf Wunsch gerne nachgereicht / liegen bei.

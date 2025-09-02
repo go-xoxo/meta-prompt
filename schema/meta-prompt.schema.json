@@ -1,0 +1,85 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MetaPrompt",
+  "type": "object",
+  "required": ["id", "version", "purpose", "prompt", "output"],
+  "properties": {
+    "id": {"type": "string"},
+    "version": {"type": "string"},
+    "schema_version": {"type": "string", "const": "Meta-Prompt-Schema 1"},
+    "encoding": {"type": "string", "enum": ["UTF-8"], "default": "UTF-8"},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "purpose": {"type": "string"},
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "type"],
+        "properties": {
+          "name": {"type": "string"},
+          "type": {
+            "oneOf": [
+              {"type": "string", "enum": ["STRING", "TEXT", "LONGTEXT", "CLOB", "MARKDOWN", "JSON", "YAML", "XML", "BINARY"]},
+              {"type": "string", "pattern": "^VARCHAR\\(\\d+\\)$"}
+            ]
+          },
+          "language": {"type": "string", "default": "nl", "description": "natürliche Sprache (gesprochen/geschrieben, vokalisierbar)"},
+          "required": {"type": "boolean", "default": true},
+          "description": {"type": "string"}
+        }
+      }
+    },
+    "stream": {
+      "type": "array",
+      "description": "Geordneter Datenstrom an die AI (Meta‑Meta‑Language).",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "content"],
+        "properties": {
+          "id": {"type": "string", "description": "Segment-ID, z. B. meta, sys, user, ctx1"},
+          "role": {"type": "string", "enum": ["meta", "system", "user", "assistant", "tool", "context"], "default": "user"},
+          "language": {"type": "string", "default": "nl"},
+          "media_type": {"type": "string", "default": "text/plain"},
+          "encoding": {"type": "string", "enum": ["UTF-8"], "default": "UTF-8"},
+          "type": {
+            "oneOf": [
+              {"type": "string", "enum": ["STRING", "TEXT", "LONGTEXT", "CLOB", "MARKDOWN", "JSON", "YAML", "XML", "BINARY"]},
+              {"type": "string", "pattern": "^VARCHAR\\(\\d+\\)$"}
+            ]
+          },
+          "content": {},
+          "notes": {"type": "string"}
+        }
+      }
+    },
+    "prompt": {"type": "string"},
+    "output": {
+      "type": "object",
+      "required": ["format"],
+      "properties": {
+        "format": {"type": "string"},
+        "encoding": {"type": "string", "enum": ["UTF-8"], "default": "UTF-8"},
+        "language": {"type": "string", "default": "nl"},
+        "schema": {"type": "object"},
+        "constraints": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "examples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "input_sample": {"type": "object"},
+          "output_sample": {}
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "rules": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "notes": {"type": "string"}
+  }
+}

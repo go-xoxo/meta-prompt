@@ -1,0 +1,128 @@
+\documentclass[a4paper,11pt]{article}
+
+% --- Packages ---
+\usepackage{fontspec}
+\usepackage[margin=0cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, urlcolor=blue, linkcolor=blue}
+
+% --- Fonts ---
+\setmonofont{FiraCode Nerd Font}[Scale=MatchLowercase, Contextuals=Alternate]
+\renewcommand{\familydefault}{\ttdefault}
+\newfontfamily\symbolfont{Segoe UI Emoji}
+\newcommand{\symb}[1]{{\symbolfont #1}}
+
+% --- Layout helpers ---
+\sloppy
+\raggedright
+
+\begin{document}
+
+% --- Two-column layout with minipages ---
+\noindent
+\begin{minipage}[t][\textheight][t]{0.45\textwidth}
+\colorbox{black}{%
+  \parbox[t][\textheight][t]{0.45\textwidth}{%
+    \color{white}
+    \vspace{1cm}
+    % Profile picture (larger, square)
+    \begin{center}
+      \includegraphics[width=6cm]{msedge_UVpJ1cwRaz.png}
+    \end{center}
+    \vspace{1em}
+    {\Large David Fritsch} \\
+    \vspace{1em}
+    \symb{📍} München, Deutschland \\
+    \symb{✉} \href{mailto:fritsch.david@gmail.com}{fritsch.david@gmail.com} \\
+    \symb{📞} +49 1515 1732557 \\
+    \symb{🌐} \href{https://linkedin.com/david_fritsch}{LinkedIn} \\
+    \href{https://github.com/go-xoxo}{GitHub} \\
+    \href{https://x.com/whatifxxx}{Twitter} \\
+    \vspace{2em}
+    {\bfseries Sprachen} \\
+    \small
+    Deutsch (Muttersprache) \\
+    Englisch (Sehr gut) \\
+    Französisch (Grundkenntnisse) \\
+    \vspace{1.5em}
+    {\bfseries Fachkenntnisse} \\
+    Power BI, Tableau, Excel \\
+    SAP BW/BI, Oracle Essbase \\
+    SQL, Python, PL/SQL \\
+    Datenmanagement, Reporting \\
+    Prozessoptimierung \\
+    \vspace{1.5em}
+    {\bfseries Soft Skills} \\
+    Kommunikativ \\
+    Analytisch \\
+    Lösungsorientiert \\
+    Teamplayer \\
+    Eigeninitiativ \\
+    \vspace{1.5em}
+    {\bfseries Interessen} \\
+    Künstliche Intelligenz \\
+    Automatisierung \\
+    Reisen, Sprachen \\
+    Tech-Community, Hackathons
+  }%
+}
+\end{minipage}%
+\hfill
+\begin{minipage}[t][\textheight][t]{0.52\textwidth}
+\vspace{1cm}
+
+{\large \symb{🚀} Kurzprofil} \\[0.5em]
+Business Analyst \& BI-Spezialist mit 10+ Jahren Erfahrung bei Telefónica Deutschland in den Bereichen Reporting, Controlling und Datenanalyse. Praxisstark in Automatisierung von Reportingsystemen, Betreuung von BI-Plattformen und als Schnittstelle zwischen Business und IT.
+
+\vspace{1.5em}
+{\large \symb{💼} Berufserfahrung}
+
+\textbf{Telefónica Deutschland} \\
+2011--2021 | München \\
+\textit{Financial Analyst / Revenue Assurance Analyst}
+\begin{itemize}[leftmargin=*]
+  \item Reporting-Funktionalitäten: DBMS, Oracle Essbase, SAP BI, Excel
+  \item Betreuung und Dokumentation von Berichtssystemen, automatisierte Tests
+  \item Prozessoptimierung, Planung und Monatsabschlüsse
+  \item Zusammenarbeit mit IT und Controlling
+  \item Beratung, Anwenderschulung
+  \item Datenanalysen und Ad-hoc-Auswertungen
+  \item Entwicklung von Reports und Standardberichten
+\end{itemize}
+
+\textbf{world of staff (Telefónica Kundenprojekt)} \\
+2010--2011 | München \\
+\textit{Corporate Reporting \& Planning Systems Specialist}
+\begin{itemize}[leftmargin=*]
+  \item Unterstützung des zentralen Konzernreportings und Monatsabschlüsse
+  \item Entwicklung und Anpassung von Berichten in Excel/PowerPoint (SAP-Umstellung)
+  \item Ad-hoc-Analysen und Systempflege
+  \item Sehr gute Leistungen, umfassende Fachkenntnisse
+\end{itemize}
+
+\vspace{1.5em}
+{\large \symb{🎓} Ausbildung}
+
+\textbf{Diplom-Betriebswirt (FH)} Internationale Betriebswirtschaft \\
+Munich Business School | Note: 2,2 ("gut") | 2009 \\
+Schwerpunkte: Konfliktmanagement (Diplomarbeit), Auslandssemester, Praktika
+
+\textbf{Abitur} \\
+Luitpold-Gymnasium München, 1999 | Englisch und Französisch
+
+\vspace{1.5em}
+{\large \symb{📑} Weiterbildung \& Zertifikate}
+
+Data Science \& KI Intensivkurs, Constructor Academy München (Mai--August 2025) \\
+Oracle SQL \& PL/SQL Zertifikat, MunIQSoft (Juni 2012)
+
+\vspace{1.5em}
+{\large \symb{👉} Aspirierter Job} \\
+Business Analyst (w/m/d) im Bankwesen (z. B. Robert Half, München)
+
+\end{minipage}
+
+\end{document}

@@ -1,0 +1,62 @@
+{
+  "id": "prompt_zum_thema",
+  "version": "1.0.0",
+  "schema_version": "Meta-Prompt-Schema 1",
+  "encoding": "UTF-8",
+  "purpose": "Erzeuge einen präzisen, einsatzfähigen Prompt zum Thema [[Thema]].",
+  "tags": ["meta", "stream", "union"],
+  "stream": [
+    {
+      "id": "meta",
+      "role": "meta",
+      "language": "nl",
+      "media_type": "text/plain",
+      "encoding": "UTF-8",
+      "type": "TEXT",
+      "content": "Regeln: Variablen im Format {{var}}. Antworte strukturiert."
+    },
+    {
+      "id": "sys",
+      "role": "system",
+      "language": "nl",
+      "media_type": "text/plain",
+      "type": "STRING",
+      "content": "Du bist ein hilfreicher, präziser Assistent."
+    },
+    {
+      "id": "ctx1",
+      "role": "context",
+      "language": "nl",
+      "media_type": "text/markdown",
+      "type": "MARKDOWN",
+      "content": "# Thema\n[[Thema]]"
+    },
+    {
+      "id": "user",
+      "role": "user",
+      "language": "nl",
+      "media_type": "text/markdown",
+      "type": "LONGTEXT",
+      "content": "Bitte gib einen einsatzfähigen Prompt mit {{content}} als Variable."
+    }
+  ],
+  "prompt": "Erzeuge einen Prompt zum Thema [[Thema]] unter Beachtung der Metaregeln.",
+  "output": {
+    "format": "markdown",
+    "encoding": "UTF-8",
+    "language": "nl",
+    "constraints": [
+      "Strukturiere mit Titel, Ziel, Prompt-Text, Format, Beispiel.",
+      "Wenn Informationen fehlen, kurz nachfragen."
+    ]
+  },
+  "examples": [
+    {
+      "input_sample": {"Thema": "Business Analyst Bewerbung"},
+      "output_sample": "# Prompt: Bewerbung als Business Analyst ..."
+    }
+  ],
+  "validation": {"rules": ["Antwort muss parsebares Markdown sein"]},
+  "notes": "language nl = natürliche Sprache, vokalisierbar."
+}
+

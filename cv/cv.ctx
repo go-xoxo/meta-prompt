@@ -1,0 +1,179 @@
+\startsectionlevel[title={David Fritsch},reference={name}]
+
+{\externalfigure[https://i.imgur.com/obulco1.png]}
+📍 München, Deutschland ✉️ fritsch.david@gmail.com 📞 +49 1515 1732557
+\goto{LinkedIn}[url(https://linkedin.com/david_fritsch)] \letterbar{} \goto{GitHub}[url(https://github.com/go-xoxo)] \letterbar{} \goto{Twitter}[url(https://x.com/whatifxxx)]
+
+\thinrule
+
+\startsectionlevel[title={🚀 Kurzprofil},reference={kurzprofil}]
+
+Business Analyst & BI-Spezialist mit 10+ Jahren Erfahrung bei Telefónica Deutschland in den Bereichen Reporting, Controlling und Datenanalyse. Praxisstark in der Automatisierung von Reportingsystemen, Betreuung von BI-Plattformen und als Schnittstelle zwischen Business und IT.
+
+\thinrule
+
+\stopsectionlevel
+
+\startsectionlevel[title={💼 Berufserfahrung},reference={berufserfahrung}]
+
+\startsectionlevel[title={{\bf
+Telefónica Deutschland}},reference={telefonica}]
+
+2011 -- 2021 \letterbar{} München {\em
+Financial Analyst / Revenue Assurance Analyst}
+
+\startitemize[packed]
+\item
+  Sicherstellung und Weiterentwicklung von Reporting-Funktionalitäten (DBMS, Oracle Essbase, SAP BI, Excel)
+\item
+  Betreuung und Dokumentation von Berichtssystemen, Durchführung von Tests
+\item
+  Prozessoptimierung, Planung und Betreuung von Monatsabschlüssen
+\item
+  Mitarbeit und Weiterentwicklung im Bereich Oracle Essbase, SAP BI, Zusammenarbeit mit IT & Controlling
+\item
+  Beratung und Unterstützung der Fachbereiche, Anwenderschulung
+\item
+  Durchführung von Datenanalysen und Ad-hoc-Auswertungen
+\item
+  Entwicklung von Reports und Standardberichten
+\stopitemize
+
+{\bf Leistungsbeurteilung:}
+Überdurchschnittliches Engagement, sehr sorgfältig, stets zur vollen Zufriedenheit, sehr gutes Team- und Schnittstellenverhalten.
+Eigenverantwortliche, präzise Arbeitsweise, Effizienz und Zuverlässigkeit werden besonders hervorgehoben.
+
+\stopsectionlevel
+
+\startsectionlevel[title={{\bf
+world of staff (Telefónica Kundenprojekt)}},reference={worldofstaff}]
+
+2010 -- 2011 \letterbar{} München {\em
+Corporate Reporting & Planning Systems Specialist}
+
+\startitemize[packed]
+\item
+  Unterstützung zentrales Konzernreporting und Monatsabschlüsse
+\item
+  Entwicklung & Anpassung von Berichten in Excel/PowerPoint, SAP-Umstellung
+\item
+  Ad-hoc-Analysen, Systempflege
+\item
+  Sehr gute Leistungen, umfassende Fachkenntnisse, geschätzter Kollege
+\stopitemize
+
+\thinrule
+
+\stopsectionlevel
+
+\stopsectionlevel
+
+\startsectionlevel[title={🎓 Ausbildung},reference={ausbildung}]
+
+\startsectionlevel[title={{\bf
+Diplom-Betriebswirt (FH), Internationale Betriebswirtschaft}},reference={diplom}]
+
+Munich Business School \letterbar{} Abschlussnote: 2,2 ("gut") \letterbar{} 2009
+
+\startitemize[packed]
+\item
+  Diplomarbeit: Konfliktmanagement für Führungskräfte (Note 2,8)
+\item
+  Auslandssemester & Praktika erfolgreich absolviert
+\stopitemize
+
+\stopsectionlevel
+
+\startsectionlevel[title={{\bf Abitur}},reference={abitur}]
+
+Luitpold-Gymnasium München \letterbar{} 1999
+
+\startitemize[packed]
+\item
+  Englisch & Französisch als Fremdsprachen
+\stopitemize
+
+\thinrule
+
+\stopsectionlevel
+
+\stopsectionlevel
+
+\startsectionlevel[title={📑 Weiterbildung & Zertifikate},reference={weiterbildung}]
+
+\startsectionlevel[title={{\bf
+Data Science & KI Intensivkurs (Vollzeit)}},reference={datascience}]
+
+Constructor Academy, München \letterbar{} Mai -- August 2025
+Zertifikat über die erfolgreiche Absolvierung eines praxisnahen Vollzeit-Intensivkurses zu Data Science & Künstlicher Intelligenz
+(Siehe Zeugnis)
+
+\stopsectionlevel
+
+\startsectionlevel[title={{\bf
+Oracle SQL & PL/SQL Zertifikat}},reference={oracle}]
+
+MunIQSoft \letterbar{} Juni 2012
+Komplexe SQL-Statements, Datenmanipulation, Stored Procedures, Trigger
+
+\thinrule
+
+\stopsectionlevel
+
+\stopsectionlevel
+
+\startsectionlevel[title={🛠️ Fachkenntnisse & Tools},reference={fachkenntnisse}]
+
+\startitemize[packed]
+\item
+  {\bf
+  BI & Analytics:} Power BI, Tableau, Excel, SAP BW/SAP BI, Oracle Essbase, SQL
+\item
+  {\bf Programmiersprachen:} Python, PL/SQL
+\item
+  Datenmanagement, Reporting-Automatisierung
+\item
+  Prozessoptimierung & Schnittstellenkommunikation
+\stopitemize
+
+\thinrule
+
+\stopsectionlevel
+
+\startsectionlevel[title={🤝 Soft Skills},reference={softskills}]
+
+💬 Kommunikativ \letterbar{} 📊 Analytisch \letterbar{} 🔎 Lösungsorientiert \letterbar{} 🤝 Teamplayer \letterbar{} 🕹️ Eigeninitiativ
+
+\thinrule
+
+\stopsectionlevel
+
+\startsectionlevel[title={🌐 Sprachen},reference={sprachen}]
+
+{\bf Deutsch:} Muttersprache {\bf
+Englisch:} Sehr gut in Wort und Schrift {\bf
+Französisch:} Grundkenntnisse
+
+\thinrule
+
+\stopsectionlevel
+
+\startsectionlevel[title={🏓 Interessen (optional)},reference={interessen}]
+
+Künstliche Intelligenz & Automatisierung \letterbar{} Reisen & Sprachen \letterbar{} Tech-Community & Hackathons
+
+\thinrule
+
+\stopsectionlevel
+
+\startsectionlevel[title={👉 Aspirierter Job},reference={aspirierter-job}]
+
+Business Analyst (w/m/d) im Bankwesen (z. B. Robert Half, München)
+
+\thinrule
+
+Zeugnisse und Zertifikate: werden auf Wunsch gerne nachgereicht / liegen bei.
+
+\stopsectionlevel
+
+\stopsectionlevel
